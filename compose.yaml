@@ -1,0 +1,15 @@
+# docker compose up, then open http://localhost:8000
+# The first start downloads the sources (45 MB) and settles passengers, about five minutes.
+services:
+  masar:
+    build: .
+    image: ghcr.io/mustafa-elsherif/masar-cairo:latest
+    ports: ["127.0.0.1:8000:8000"]
+    volumes: ["masar:/data"]
+    read_only: true
+    tmpfs: ["/tmp"]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    restart: unless-stopped
+volumes:
+  masar:
