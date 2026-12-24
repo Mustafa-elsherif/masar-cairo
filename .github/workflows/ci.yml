@@ -39,8 +39,8 @@ jobs:
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: "3.13"
-      - run: pip install playwright==1.56.0 && playwright install --with-deps chromium
-      - run: python tests/browser_smoke.py
+      - run: pip install playwright==1.66.1 # it drives the Chrome that the runner already has
+      - run: BROWSER_CHANNEL=chrome python tests/browser_smoke.py
 
   feed:
     runs-on: ubuntu-latest
