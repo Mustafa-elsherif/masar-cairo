@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: If you use Masar, please cite it as below, and cite Transport for Cairo for the data.
+title: "Masar: reassigning Greater Cairo's existing public transport fleet"
+type: software
+authors:
+  - family-names: ElSherif
+    given-names: Mustafa
+repository-code: https://github.com/Mustafa-elsherif/masar-cairo
+license: MIT
+version: 0.1.0
+date-released: "2026-12-24"
+keywords: [public transport, transit network design, optimal strategies, column generation, Cairo]
