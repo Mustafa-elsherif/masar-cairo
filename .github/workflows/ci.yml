@@ -1,0 +1,90 @@
+name: ci
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      matrix:
+        python: ["3.11", "3.13"]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: ${{ matrix.python }}
+      - run: pip install ".[dev]"
+      - run: ruff check . && ruff format --check .
+      - run: pytest -q
+
+  page:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+      - run: pip install playwright==1.56.0 && playwright install --with-deps chromium
+      - run: python tests/browser_smoke.py
+
+  feed:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+      - run: pip install .
+      - name: Write the plan as a feed, from the source files
+        run: |
+          masar fetch
+          masar gtfs plan.zip
+      - name: Check it with MobilityData's validator
+        env:
+          JAR: https://github.com/MobilityData/gtfs-validator/releases/download/v7.1.0/gtfs-validator-7.1.0-cli.jar
+          SUM: 52c2785089aaf04e7ba1bb11b2db215692e2622eb0e196b823c194d156d9b58c
+        run: |
+          curl -fsSL "$JAR" -o validator.jar
+          echo "$SUM  validator.jar" | sha256sum --check
+          java -jar validator.jar --input plan.zip --output_base report --skip_validator_update
+          python scripts/feed_report.py report/report.json
+
+  image:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: docker build -t masar .
+      - name: Start from nothing, wait for passengers to settle, and ask the way
+        run: |
+          docker run -d --name masar --read-only --tmpfs /tmp --cap-drop ALL -p 127.0.0.1:8000:8000 masar
+          curl --retry 20 --retry-delay 1 --retry-all-errors -fsS http://localhost:8000/ | grep -q 'data-live'
+          for i in $(seq 100); do
+            curl -fsS http://localhost:8000/healthz && break
+            docker ps --quiet --filter name=masar | grep -q . || { docker logs masar; exit 1; }
+            sleep 10
+          done
+          curl -fsS 'http://localhost:8000/api/trip?from=Bahteim&to=Tahrir' | tee trip.json
+          python3 -c "import json; t = json.load(open('trip.json')); assert t['plan']['minutes'] <= t['today']['minutes']"
+          docker logs masar
+          docker rm -f masar
