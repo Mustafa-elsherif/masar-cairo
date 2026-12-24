@@ -71,6 +71,19 @@ class Planner:
         self.history: list[dict] = []
         self.price: dict[int, float] = {}
 
+    def resume(self, plan: Plan) -> None:
+        """Start from a plan and its new lines, brought within this planner's own limits."""
+        self.net, self.level, self.recorded = plan.net, plan.level.copy(), plan.recorded
+        self.through = np.zeros(len(self.net.pos_stop))
+        self.boarded = np.zeros(len(self.net.pos_stop))
+        low, high = self._limits()
+        for kind in range(METRO):
+            m = np.flatnonzero(self.net.route_kind == kind)
+            if len(m):
+                self.level[m] = _share(
+                    self.level[m], self.net.vehicles[m], low[m], high[m], self.fleet[kind]
+                )
+
     def _limits(self):
         """The least and most of each route's service, as multiples of what the network has."""
         new = np.arange(len(self.level)) >= self.recorded

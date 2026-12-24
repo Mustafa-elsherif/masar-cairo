@@ -93,6 +93,14 @@ def test_no_route_runs_more_often_than_the_busiest_does_today():
 
 def test_a_gentler_plan_takes_less_from_each_route():
     net = town(7, lines=10, stops=16)
-    p = Planner(net, riders(net), keep=0.9)
-    p.settle(30)
-    assert p.level.min() >= 0.9 - 1e-9
+    bold = Planner(net, riders(net))
+    bold.settle(30)
+    assert bold.level.min() < 0.6
+    gentle = Planner(net, riders(net), keep=0.9)
+    gentle.resume(bold.plan())
+    gentle.settle(30)
+    assert gentle.level.min() >= 0.9 - 1e-9
+    for kind in (0, 4):
+        m = net.route_kind == kind
+        used = (net.vehicles[m] * gentle.level[m]).sum()
+        assert used == pytest.approx(net.vehicles[m].sum(), rel=1e-6)
