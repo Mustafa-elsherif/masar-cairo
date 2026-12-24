@@ -1,0 +1,929 @@
+route_id,route,vehicle,an_hour_today,an_hour_planned
+-6XpwB9WWYaBpVKpKkJAA,1st Settlement Station (New Cairo) - Mazallat Station,minibus,4.00,4.30
+-VhmbIy80una-3ZcYAtuQ,Ard El Lewaa - Barageel St,microbus,3.00,1.50
+-lI1f278TKfnCnumdD48V,Cairo University Metro - Znen (Awwel Al Eshreen),microbus,38.00,19.01
+-nJDno82fXTeOuqXP8Q3H,Ahmed Helmy Station - Asmarrat,bus,1.00,0.50
+0A3pcPjwLEpq7hwveYoyO,10th of Ramadan Station - Alf Maskan Station,microbus,13.00,6.50
+0XAvSntelgtvUQzvAfLqW,6th District - 6th of October (Al Souq Al Qadeem) - Moassasa Station,microbus,3.00,1.50
+0ij9-cfVgid7IW1oTQKdT,Basateen - Mazallat Station,minibus,2.50,1.25
+0mQ8cT0ZE81ogwfFKHdrc,Al Zawya Al Hamra Station - Arab Maadi Station,minibus,3.00,1.50
+0yN0f3emwwLcW287INPnm,Dawaran Shubra Station - Masaken Al Shorouq,minibus,2.00,1.00
+15BSVKWwvsIQTR_rWUxzo,Arab Al Tawaila - Darrasa,minibus,3.00,1.50
+189igEKLGNwIUDl8gfOwh,Abboud - New Marg Station,microbus,19.00,57.00
+1ZbDBsUQUJRub7iZYmHFI,Dar El Salam - Fayda Kamel,microbus,26.50,13.26
+1hy6BzswcfezL07nZtvGZ,Masaken Ain Shams Station - Matareya Square Station,microbus,2.00,1.00
+1mr8RU0a90VsX2pRB9Rfl,Abou El Numrus - Moneeb Station,microbus,8.50,4.25
+21kZwsX6wTR98GRcou2yw,Kilo 4 & Half Station - Moassasa Station,bus,3.00,1.50
+24kdxuuUjA0qtjg6P-OPh,Abd Al Moneim Riad Station - Qalyoub,bus,2.00,1.00
+26Q9q9X6pYG2gBMg7IWKk,Mazlaqan Al Deweqa - Moneeb Station,microbus,4.00,2.00
+2EAwBcn3IACPZ0xefVHUM,6th District - 6th of October (Al Souq Al Qadeem) - New Marg Station,microbus,4.00,2.00
+2GAYQWfWuEdIk5hhjFe2Q,Ahmed Helmy Station - Bigam,microbus,12.00,6.00
+2NGKDEeZqTOn-h078Hniy,Haram & Marioteya Station - Zahraa Madinet Nasr,microbus,4.50,13.50
+2Wxf2h2nrj2e5sjOpMram,Bulaq Al Dakrur Station - Masaken Sheraton,minibus,2.50,1.25
+2eCfQDCqolqzBE6SOlWnJ,Al Nozha Al Gadida Station (Gesr El Suez Garage) - Mazlaqan Ain Shams,microbus,38.00,20.42
+2kavxuzVoPAIs0Zo7SkfI,6th District - 6th of October (Al Souq Al Qadeem) - Hossary Station,suzuki,17.00,8.50
+2nunj7L0d16GI8GHhNASo,10th of Ramadan Station - Al Sayeda Aisha Station,microbus,16.50,49.50
+2tYSJSKAX45ZXdXge4fde,1st Settlement Station (New Cairo) - Abd Al Moneim Riad Station,bus,4.00,2.00
+2teNSAc0dVegVu5GOxcn-,1st Settlement Station (New Cairo) - Bashtil,bus,2.00,1.00
+30QI2WFsvNrXncGOrD-Yl,Carrefour - Maadi - Masaken Betcho,suzuki,8.50,16.12
+3Dt_GqyHPoLGPo1ZegcTc,Lebanon Square Station - Zahraa Madinet Nasr,minibus,4.50,13.50
+3JpAdi2uPwMtPTnRK6Jyp,Al Omraneyya Al Gadida - Darrasa,minibus,3.00,1.50
+3WAtjq7S69P9s8WhLOr4f,Abd Al Moneim Riad Station - Cairo Airport Station,bus,3.00,1.50
+3Yvct3Jc-AgCLWnx8iJb-,Al Sa'a Square Station - Helmeyet El Zaitoun Metro,microbus,42.50,44.18
+3dezhf9N-kKXYX4egwMmg,Imbaba Station - Mosheer Ahmed Ismail (Sheraton),minibus,5.00,2.50
+3k65ONadSSpqWJMm7jv4a,Al Sayeda Nafeesa - El Warsha (Ezbet Al Nakhl),minibus,2.00,1.00
+3waGFbKHjbGyHsGw8XnY4,Giza Square Station - Hyper 1 Station,microbus,3.00,1.50
+4AnLqrfTx4EzrhVcahl7F,Abboud - Bulaq Al Dakrur Station,microbus,3.00,1.50
+4E_NzHWE6SBBt9WiSwera,10th of Ramadan City - 10th of Ramadan Station,microbus,29.00,14.51
+4P_RC_FgHuWtFC8yoCbgz,Giza Square Station - Moassasa Station,bus,2.00,1.00
+4cp78uINFpGWUO3lvHpAX,Awwel Makram Ebeid - Ghamra Station,microbus,7.50,3.75
+4oru4f3TseNYYICmUR910,Hadaba Wosta (Moqattam) - Manshiyat Nasser Station,microbus,2.00,1.00
+4xLmOtIrO8HsH5BVeVgIZ,3rd Settlement (New Cairo) - Abd Al Moneim Riad Station,bus,4.00,2.00
+58ec_pyCB_Gbm8WqhvAx2,1st Settlement Station (New Cairo) - Dawaran Shubra Station,bus,2.00,1.00
+5CqnnGEDncnHS7HZkkGTj,Al Omraneyya Al Gadida - Kilo 4 & Half Station,minibus,4.00,12.00
+5KspV5Hlbm-No0kYZeowS,Haram Mashaal Station - Ramses Station,microbus,10.00,5.00
+5l1G65qweO5GdBQpfy1EM,10th District Station (Nasr City) - Ramses Station,microbus,7.50,22.50
+5uY9vir47u3ABX4ON8Tf3,Ahmed Helmy Station - Moassasa Station,microbus,5.50,2.75
+5v34MuGjLYA0AFM7dhCCE,Abbasseya Station - Moneeb Station,bus,3.00,1.50
+5ykQMXv-xTjnuXq5iovF7,Abd Al Moneim Riad Station - AUC Bus Station,bus,2.50,1.25
+63Gw347SsNx2agQWusD3h,1st Settlement Station (New Cairo) - Abou Al Reesh,minibus,3.00,1.50
+67VWfBwz-LVqC7OxaN5Cj,Haram & Marioteya Station - Kerdasa Station,microbus,11.00,16.62
+6HiNrwyzAw5JGPUdaty-0,Imbaba Station - Ramses Station,microbus,13.00,6.50
+6K4_YEnZjlrZGldv7Yl2T,Imbaba Station - Moassasa Station,microbus,6.50,3.25
+6KGSCH_P7m-jw7W1PR0Ht,Alf Maskan Station - New Cairo Court Station,microbus,26.00,13.01
+6Qg43sT3Clqienri3AXm7,10th of Ramadan Station - Ahmed Helmy Station,microbus,2.00,1.00
+6snbHgT_od7Wcobjy2M68,Ahmed Helmy Station - New Marg Station,bus,3.00,1.50
+79A4DBdhOZXDQqFQNdq_5,Carrefour - Maadi - Zahraa Metro,suzuki,19.50,58.50
+7FCzhO02lSZAAW-JhYn9s,Isko - Matbaa Station,minibus,2.50,2.99
+7K3l-wUpwMqCltVD6bzOd,Giza Square Station - Imbaba Station,cooperative,4.00,2.00
+7S_gkEV2bsYICm8FcrJRV,Al Nozha Al Gadida Station (Gesr El Suez Garage) - Matbaa Station,minibus,3.50,1.75
+7ZNJgilomPVVQdSvyInsq,Amr Ibn El Aas Station - Moassasa Station,bus,1.00,0.50
+7rXRm-ODpC-4pUd0AdZcX,Rehab - Gate 6 - Znen (Awwel Al Eshreen),minibus,3.00,1.50
+8Evj6WpZuMv4pgAH6uHVo,Abageyah - Imbaba Station,bus,3.00,1.50
+8RzwcHgdiBJrQow3-bGIj,Giza Square Station - Haram Areesh (Sahl Hamza),microbus,20.00,10.01
+8TSoqsVo41bExi7Jg16qQ,Bulaq Al Dakrur Station - Ramses Station,microbus,5.50,2.75
+8X8gLBYp6o4Z9Dc0_MySn,Hyper 1 Station - Remaya Station (New Mashaal),microbus,11.00,5.50
+8e41N39_w9qPLPFGgB8Hq,7th District Station (Nasr City) - New Marg Station,minibus,2.00,1.00
+9HZEMuRNsQzN9flynqhET,Al Malek Al Saleh - Matbaa Station,microbus,9.50,4.75
+9JtrrWplRidMq_w6-6Bs8,Al Warraq Station - Ramses Station,microbus,48.00,51.86
+9WQz2Uku_lDLfa9xlAq6e,Abbasseya Station - Helwan Station,microbus,8.00,24.00
+9j2ux9o5-KraQgcDFxC0H,Al Qanatir Al Khayriyyah - Attaba,bus,2.00,1.00
+9utw1A6O1TUOZSdVJXnIN,Cairo Airport Station - Dawaran Shubra Station,bus,3.00,1.50
+9vBFhlX-T17hM_HD2xuxr,Moassasa Station - Tagneed (Al Remaya),bus,4.00,2.00
+A45ex-5A-EQJSEd1EPD_K,Masaken Ain Shams Station - Motseian,bus,1.00,0.50
+ADJZbj6QAtiHt8lqBibnV,Darrasa - Isko,minibus,2.00,1.03
+AGY_Gm1,Abd Al Moneim Riad Station - Lotus (5th Settlement),private bus,2.00,1.00
+AGY_Gm2,Abd Al Moneim Riad Station - Masaken Sheraton,private bus,2.00,1.00
+AGY_Gm4,AUC Bus Station - Lebanon Square Station,private bus,2.00,1.00
+AGY_Gm7,Bulaq Al Dakrur Station - Rehab - Gate 6,private bus,2.00,1.00
+AK9Xq6-wtWH9sbUvuMUdZ,Al Omraneyya Al Gadida - Al Zawya Al Hamra Station,minibus,3.00,9.00
+AWvboTfFAFIfUgBcz8N8_,Imbaba Station - Isaaf,microbus,5.50,2.75
+AYG5Jeb5RQthuAg3x6gL_,1st Settlement Station (New Cairo) - Masaken Ain Shams Station,minibus,2.00,1.00
+Ad2qtlLVDY6f99l6Ca-O6,Attaba - Isbiko Station,bus,2.00,1.00
+AflV7b-3AGXaMj90ZBio9,Bashtil - Masaken Ain Shams Station,minibus,3.00,1.50
+AkZ8btBfGZichKXXhgGwM,Haram Mashaal Station - Hyper 1 Station,microbus,6.50,3.25
+AsBiwEEcVj3jrx8lh9jms,Attaba - Om Bayoumi (Mintay),bus,1.00,0.50
+AsoLzlPVywndjqDIeorpb,Masaken Ain Shams Station - Ramses Station,microbus,15.00,24.17
+B31s4JolfJ0z-HLdNoXCR,Abou Wafya - Al Sayeda Nafeesa,bus,2.00,1.00
+BBlbsema50qEzicPBcriq,8th District (Nasr City) - Al tabba - Masaken Betcho,minibus,2.00,2.80
+BJ5gu8S2fvtVIQNgi3LNC,Masaken Dahshour - Remaya Station (New Mashaal),suzuki,13.00,21.68
+BOX_6O002,10th District Station (6th of October) - 6th District - 6th of October (Al Souq Al Qadeem),box,5.00,5.00
+BOX_6O003,10th District Station (6th of October) - Dolce,box,5.00,5.00
+BOX_6O004,10th District Station (6th of October) - Laylat Al Qadr Station,box,5.00,5.00
+BOX_6O006,Al Muluk - Hossary Station,box,5.00,5.00
+BOX_6O016,Laylat Al Qadr Station - Total (6th of October),box,5.00,5.00
+BOX_6O022,6th District - 6th of October (Al Souq Al Qadeem) - Industrial Zone 3,box,5.00,5.00
+BOX_6O023,6th District - 6th of October (Al Souq Al Qadeem) - Hamada Emam,box,5.00,5.00
+BOX_6O024,6th District - 6th of October (Al Souq Al Qadeem) - Daewoo,box,5.00,5.00
+BOX_6O028,Al Mostaqbal Entrance - Masaken Othman (6th of October),box,5.00,5.00
+BTapayFKafajyYHQLI30g,Ahmed Helmy Station - Saqr Quraish Station,bus,2.50,1.25
+BV3Lpd-u_IqoQTTAGrXsT,Attaba - Tagneed (Al Remaya),minibus,4.00,2.00
+BV6LVVgDgSW-cSt6IkTzS,Asmarrat - Athar Al Naby,bus,3.00,1.50
+BamKiGYQ3P_xZETsNX1a5,Al Sayeda Aisha Station - Znen (Awwel Al Eshreen),microbus,5.00,2.50
+Bp6VC-w4hVf07QNNC-TUQ,Al Omraneyya Al Gadida - Ibrahim Bek,bus,2.00,1.00
+C6RjvuOaE6Jy7WRZtUxaM,Abbasseya Station - Moassasa Station,bus,4.50,2.25
+CBxRb0VoXyLWRjw97cRXJ,Giza Square Station - Kilo 4 & Half Station,minibus,3.00,1.50
+COOP_GZ006,Giza Square Station - Haram Mashaal Station,cooperative,5.00,2.50
+COOP_GZ009,Applied Arts - Cairo University - Lebanon Square Station,cooperative,3.00,9.00
+COOP_GZ011,Giza Square Station - Lebanon Square Station,cooperative,2.00,3.17
+COOP_GZ019,Giza Square Station - Remaya Square,cooperative,5.00,2.50
+COOP_GZ028,Bulaq Al Dakrur Station - Giza Square Station,cooperative,2.00,5.58
+COOP_GZ029,Giza Square Station - Tagneed (Al Remaya),cooperative,1.50,0.75
+COOP_GZ062,Ard El Lewaa - Giza Square Station,cooperative,5.00,15.00
+COOP_IC024,10th of Ramadan Station - Gas (Banks Area),cooperative,5.00,2.50
+COOP_IC042,10th of Ramadan Station - FUE,cooperative,5.00,2.50
+COOP_IC044,New Marg Station - Rehab - Gate 13 - 12,cooperative,5.00,15.00
+COOP_IC065,Al Warraq Station - Hyper 1 Station,cooperative,5.00,2.50
+COOP_IC075,Al Hamd Square Station - New Marg Station,cooperative,5.00,9.40
+COOP_IC077,New Cairo Academy - New Marg Station,cooperative,5.00,3.49
+COOP_IC083,Hyper 1 Station - Qawmeya Arabeya,cooperative,5.00,2.50
+COOP_IC084,10th of Ramadan Station - Hyper 1 Station,cooperative,5.00,2.50
+COOP_IC088,10th of Ramadan Station - Al Hamd Square Station,cooperative,5.00,2.50
+COOP_IG026,10th District Station (Nasr City) - Qalyoub Exit,cooperative,2.50,1.25
+COOP_IG045,Moassasa Station - New Marg Station,cooperative,3.50,10.50
+COOP_IG048,Mazallat Station - Qalyoub,cooperative,5.00,3.95
+COOP_IG053,Bulaq Al Dakrur Station - Ramses Station,cooperative,5.00,2.66
+COOP_IG064,Imbaba Station - Ramses Station,cooperative,3.50,1.75
+COOP_IG069,Bab Al Shaaria Square - Ibrahim Bek,cooperative,0.50,1.50
+COOP_IG072,Attaba - Om Bayoumi (Mintay),cooperative,1.00,0.50
+COOP_IG080,Al Shari' Al Gadeed (Bahteem) - Bab Al Shaaria Square,cooperative,0.50,0.25
+COOP_IG081,Bab Al Shaaria Square - Khosous,cooperative,1.00,3.00
+COOP_QA001,Moassasa Station - Qalyoub,cooperative,1.00,0.50
+COOP_QA002,Isko - Moassasa Station,cooperative,3.00,1.50
+COOP_QA003,Moassasa Station - Qalyoub El Balad,cooperative,2.00,6.00
+COOP_QA005,Bahtim Square - Moassasa Station,cooperative,4.50,2.25
+COOP_QA007,Abou Zaabal - Mostorod Ring Rd,cooperative,5.00,7.42
+CS3b3rHHRUxTf_IncW5DA,Haram & Marioteya Station - Helwan Station,microbus,12.00,21.09
+CT0zYWqMQPGAbKnQfzLyJ,Abd Al Moneim Riad Station - Masaken Almaza,bus,2.00,1.00
+CTA_1,3rd Settlement (New Cairo) - New Marg Station,bus,3.00,1.50
+CTA_1005,Dawaran Shubra Station - Obour Market,bus,0.50,0.92
+CTA_1009,Attaba - Masaken Betcho,bus,1.00,0.50
+CTA_1010,1st Settlement Station (New Cairo) - Attaba,bus,5.00,2.50
+CTA_1016,Al Shorouq - Dawaran Shubra Station,bus,3.00,1.50
+CTA_1018,3rd Settlement (New Cairo) - Ahmed Helmy Station,bus,4.00,2.00
+CTA_1019,1st Settlement Station (New Cairo) - Masaken Zeinhom Station,bus,5.00,2.50
+CTA_1021,8th District (Nasr City) - Al tabba - Imbaba Station,bus,0.50,0.25
+CTA_1022,6th District - 6th of October (Al Souq Al Qadeem) - Giza Square Station,bus,4.00,2.00
+CTA_1024,Ahmed Helmy Station - Kattameya (Mahmoudeya),bus,5.00,2.50
+CTA_1025,15th of May - Abd Al Moneim Riad Station,bus,0.50,0.25
+CTA_1026,Abd Al Moneim Riad Station - Hadaba Wosta (Moqattam),bus,0.50,0.25
+CTA_103-1094,Attaba - Motseian,bus,0.50,0.25
+CTA_1031,Imbaba Station - Masaken Betcho,bus,1.50,4.43
+CTA_1047,Abd Al Moneim Riad Station - Badr Station (Sheikh Zayed),bus,2.00,1.00
+CTA_104S,Attaba - Bashtil,bus,1.50,0.75
+CTA_1053,7th District Station (Nasr City) - Masaken Al Wehda,bus,0.50,0.25
+CTA_106-1069,Attaba - Moneeb Station,bus,1.00,0.50
+CTA_1063,Attaba - Zahraa Ain Shams,bus,0.50,0.25
+CTA_1064,3rd Settlement (New Cairo) - Attaba,bus,5.00,2.50
+CTA_1073,Amr Ibn El Aas Station - Moassasa Station,bus,0.50,0.25
+CTA_1076,Attaba - Moassaset Al Zakah,bus,1.00,0.50
+CTA_1078,1st Settlement Station (New Cairo) - Matbaa Station,bus,5.00,2.50
+CTA_1081,Abd Al Moneim Riad Station - Isbiko Station,bus,1.00,0.50
+CTA_1083,Abd Al Moneim Riad Station - Obour Station,bus,5.00,2.50
+CTA_1087,Abou Wafya - Masaken Sheraton,bus,0.50,0.25
+CTA_1088,15th of May - Abbasseya Station,bus,2.00,4.88
+CTA_1097,7th District Station (Nasr City) - Lebanon Square Station,bus,0.50,0.25
+CTA_1107,Imbaba Station - Kattameya (Mahmoudeya),bus,5.00,2.50
+CTA_1108,Giza Square Station - Hadaba Wosta (Moqattam),bus,1.00,0.50
+CTA_1118,7th District Station (Nasr City) - Tagneed (Al Remaya),bus,0.50,0.25
+CTA_1123,Bulaq Al Dakrur Station - Qism El Hadayek,bus,0.50,0.25
+CTA_1128,Asmarrat - Mazallat Station,bus,0.50,0.25
+CTA_1129,Amiriya - Moneeb Station,bus,3.00,1.50
+CTA_1134,Abbasseya Station - Moneeb Station,bus,3.00,1.50
+CTA_1136,1st Settlement Station (New Cairo) - Al Zawya Al Hamra Station,bus,5.00,2.50
+CTA_1140,Imbaba Station - Moneeb Station,bus,0.50,0.25
+CTA_1144,Abageyah - Ibrahim Bek,bus,0.50,1.50
+CTA_1145,Mazallat Station - Tagneed (Al Remaya),bus,0.50,0.25
+CTA_1147,Attaba - Obour Station,bus,3.00,1.50
+CTA_1148,Abd Al Moneim Riad Station - Isbiko Station,bus,3.00,7.11
+CTA_1150,15th of May - Giza Square Station,bus,0.50,0.25
+CTA_1160,Giza Square Station - Moassasa Station,bus,3.00,1.50
+CTA_1161,1st Settlement Station (New Cairo) - Moneeb Station,bus,3.00,1.50
+CTA_1162,Moneeb Station - Zahraa Madinet Nasr,bus,3.00,1.50
+CTA_130,Abd Al Moneim Riad Station - Masaken Helmeyet Al Zaitoun,bus,3.00,1.50
+CTA_15,Abd Al Moneim Riad Station - Saft Al Laban,bus,1.00,0.50
+CTA_170,Abou Wafya - Mamaleek Station-Manial (Meqyas),bus,1.50,0.75
+CTA_190-1117,Darrasa - Imbaba Station,bus,0.50,0.25
+CTA_2,AUC Bus Station - Qism El Hadayek,bus,1.00,0.50
+CTA_204,Abbasseya Station - Khosous,bus,1.00,3.00
+CTA_24T,7th District Station (Nasr City) - Darrasa,bus,2.50,1.25
+CTA_250,Attaba - Warraq Al Arab (Cima),bus,1.00,0.50
+CTA_26T,Abbasseya Station - Amr Ibn El Aas Station,bus,1.00,0.50
+CTA_306,Amiriya - Giza Square Station,bus,5.00,10.35
+CTA_317,10th of Ramadan Station - Badr City,bus,1.00,0.50
+CTA_318,Al Nozha Al Gadida Station (Gesr El Suez Garage) - Cairo Airport Station,bus,2.50,1.25
+CTA_31S,Al Zawya Al Hamra Station - Giza Square Station,bus,1.00,0.50
+CTA_321,Khanka - New Marg Station,bus,1.50,4.50
+CTA_342,Al Magzar (Mariouteya) - Qalaa Station,bus,2.50,1.57
+CTA_366-1054,Ahmed Helmy Station - Cairo Airport Station,bus,1.00,0.50
+CTA_370,Abbasseya Station - Badr Station (Sheikh Zayed),bus,5.00,2.50
+CTA_3G,Darrasa - Koleyet Al Banat - Azhar University,bus,1.00,0.50
+CTA_43,Attaba - Bus Stop 43 (Matareya),bus,1.00,0.50
+CTA_44S-1042,Abd Al Moneim Riad Station - Zahraa Ain Shams,bus,1.00,0.50
+CTA_46,Masaken Helmeyet Al Zaitoun - Masaken Zeinhom Station,bus,4.00,2.00
+CTA_507,Giza Square Station - Masaken Sheraton,bus,0.50,0.25
+CTA_530,Cairo Airport Station - Qalyoub,bus,0.50,0.25
+CTA_531,Attaba - Om Bayoumi (Mintay),bus,0.50,0.25
+CTA_532,Abbasseya Station - Basateen,bus,1.00,0.50
+CTA_568,Attaba - Lebanon Square Station,bus,1.50,0.75
+CTA_580,Asmarrat - Manshiyat Nasser Station,bus,2.00,1.00
+CTA_65,8th District (Nasr City) - Al tabba - Amr Ibn El Aas Station,bus,4.00,2.00
+CTA_67,Koleyet Al Banat - Azhar University - Masallah Al Gadeda Station (Matareyya),bus,4.00,2.00
+CTA_69,1st Settlement Station (New Cairo) - Attaba,bus,4.00,2.00
+CTA_73,Manshiyat Nasser Station - Qism El Hadayek,bus,4.00,2.00
+CTA_794,Giza Square Station - Masaken Sheraton,bus,0.50,0.25
+CTA_80,10th District Station (Nasr City) - Darrasa,bus,3.50,1.75
+CTA_82,Abd Al Moneim Riad Station - Masarra,bus,1.50,0.75
+CTA_828,Abd Al Moneim Riad Station - Masaken Ain Shams Station,bus,0.50,0.26
+CTA_83,Amr Ibn El Aas Station - Om Bayoumi (Mintay),bus,4.00,2.00
+CTA_833,Mazallat Station - Motseian,bus,1.00,0.50
+CTA_840,Al Sayeda Nafeesa - Qism El Hadayek,bus,0.50,0.25
+CTA_86,Abageyah - Warraq Al Arab (Cima),bus,0.50,0.25
+CTA_900,Abd Al Moneim Riad Station - Tagneed (Al Remaya),bus,0.50,0.25
+CTA_910,Imbaba Station - Matbaa Station,bus,0.50,0.25
+CTA_912-1048,7th District Station (Nasr City) - Moneeb Station,bus,0.50,0.25
+CTA_914,Abbasseya Station - Dawaran Shubra Station,bus,0.50,0.25
+CTA_915,Darrasa - Moassasa Station,bus,1.00,0.50
+CTA_92-1050,Hegaz Square - Imbaba Station,bus,1.00,0.50
+CTA_940S,Abd Al Moneim Riad Station - Salam Alexandria Station,bus,0.50,1.03
+CTA_945-1082,Amr Ibn El Aas Station - Masaken Ain Shams Station,bus,2.00,1.00
+CTA_970-1051,Cairo Airport Station - Moassasa Station,bus,0.50,0.25
+CTA_975,Hegaz Square - Moassasa Station,bus,1.50,0.75
+CTA_982,Ahmed Helmy Station - Hawamdeyya,bus,0.50,0.25
+CTA_987,Ahmed Helmy Station - Badrasheen Station,bus,1.00,0.50
+CTA_990,Masaken Ain Shams Station - Motseian,bus,0.50,0.25
+CTA_99SS,Al Sayeda Aisha Station - Imbaba Station,bus,3.00,1.50
+CTA_M_100,Cairo Airport Station - Lebanon Square Station,minibus,0.50,1.50
+CTA_M_112,Abou Al Reesh - Masaken Sheraton,minibus,0.50,0.25
+CTA_M_117,1st Settlement Station (New Cairo) - Abd Al Moneim Riad Station,minibus,5.00,2.50
+CTA_M_142,1st Settlement Station (New Cairo) - Mazallat Station,minibus,5.00,2.50
+CTA_M_158,Abd Al Moneim Riad Station - Cairo Airport Station,minibus,0.50,0.25
+CTA_M_161,Kilo 4 & Half Station - Orabi Bridge,minibus,1.00,3.00
+CTA_M_167,Lebanon Square Station - Zahraa Madinet Nasr,minibus,1.00,3.00
+CTA_M_180,1st Settlement Station (New Cairo) - Orabi Bridge,minibus,0.50,0.25
+CTA_M_19,1st Settlement Station (New Cairo) - Abd Al Moneim Riad Station,minibus,5.00,2.50
+CTA_M_201,Al Warraq Station - Tagneed (Al Remaya),minibus,0.50,0.25
+CTA_M_3,Abd Al Moneim Riad Station - Hegaz Square,minibus,0.50,0.73
+CTA_M_302,1st Settlement Station (New Cairo) - Mamaleek Station-Manial (Meqyas),minibus,5.00,2.50
+CTA_M_400,Isko - Laylat Al Qadr Station,minibus,1.00,0.50
+CTA_M_606,Cairo Airport Station - Lebanon Square Station,minibus,0.50,1.50
+CgY1MncbobepPdQSZZ9dl,Ibrahim Bek - Mamaleek Station-Manial (Meqyas),bus,3.50,7.69
+D2cZnF4D57su9lDHL4c-h,1st Settlement Station (New Cairo) - Matbaa Station,minibus,5.00,2.50
+DC_H6AbB75qp51RmOSCrt,1st Settlement Station (New Cairo) - Abd Al Moneim Riad Station,bus,4.00,2.00
+DafSYVkgsDYBZs729kZGD,Can Can 12th District (6th of October) - Imbaba Station,bus,2.00,1.00
+DbgUPH8AHAnBT59Ux_FrC,Abbasseya Station - Matbaa Station,bus,2.00,1.00
+DfiU0lrz_ql4vTYVNSlmz,Al Omraneyya Al Gadida - Attaba,bus,3.50,1.75
+Dnad46KxSgtz6WrdlQUHY,Asmarrat - Manshiyat Nasser Station,suzuki,2.00,1.00
+DtLLG0DY2SgylTir-e5kd,Amr Ibn El Aas Station - Om Bayoumi (Mintay),bus,1.50,0.75
+E5kbHujl_1NdyyZVDIILb,Al Toub Al Ramly - Bulaq Al Dakrur Station,bus,2.50,1.25
+EJJbs0wpO3klUlJZZvU3J,Imbaba Station - Masaken Betcho,bus,1.00,0.50
+EN8O17ndwKGdqbV4Vemgm,Amiriya - Moneeb Station,bus,3.00,1.50
+ER0t9nxcaa0Md4Nm7r-oa,Qalaa Station - Zahraa Ain Shams,minibus,3.00,1.50
+EbtM_hQ0jhsQyuGc5GCpz,CIC - Hyper 1 Station,suzuki,28.00,14.00
+EdxCXX3s8ILq_VMt8162G,Al Zawya Al Hamra Station - Imbaba Station,microbus,6.50,3.25
+EgKIe-2AnaMNxtDaRSfZi,Gas (Banks Area) - Kattameya (Mahmoudeya),suzuki,7.50,3.75
+Eib3Hm9Na_KFRfgk0ykjn,Alf Maskan Station - Gas (Banks Area),microbus,33.00,16.51
+Eq5DUhwePKrivC_r5EyAz,Al Sayeda Aisha Station - Imbaba Station,bus,3.00,1.50
+EvrZ1dQ_nxwknC6nlhifj,Ahmed Helmy Station - Mazlaqan Ain Shams,bus,1.50,0.75
+EwqAOaw248bX7cqrouzx3,Hadaek EL Kobba - Mostorod Station,microbus,40.00,20.01
+F-huxTOsiGcnkweRGwZg8,10th of Ramadan Station - Attaba,minibus,3.00,1.50
+F-oBh93OH6Ie4snCmxj8i,Basrawy - Ramses Station,microbus,20.00,59.83
+FBT0F0L0nZP2Z5ICmHls-,Giza Square Station - Matbaa Station,microbus,15.00,7.50
+FCAAr3fes-LcOKbkahMq-,Mazallat Station - Mostorod Station,microbus,12.00,23.15
+FI3sY62cvzwcF6qpLJTuV,Helwan Post Office - Tibeen,microbus,9.50,4.75
+FXHbwS2tr2kd-8DtfhIgo,Ahmed Maher Hospital - Matbaa Station,microbus,26.50,19.77
+FptsKvc-vW3cBoVWdYDUL,Ahmed Helmy Station - Haram & Marioteya Station,bus,4.00,2.00
+FugP1Vj46_hKrrCUcBN5G,1st Settlement Station (New Cairo) - Isko,minibus,4.00,2.00
+Fuoze4mwamBt6aoqW-wJH,Matareya Square Station - Roxy,microbus,10.00,30.00
+G3SanxHficxx5Wx3Kfnn0,Hyper 1 Station - Lebanon Square Station,microbus,9.50,4.75
+G78c4G-oy20XNbcMYCzxY,Dawaran Shubra Station - Orabi Bridge,microbus,20.00,10.01
+GKwSUuezWdV45Rd_Qtady,Abd Al Moneim Riad Station - Faisal Tawabek,microbus,6.50,3.25
+GRN_G1,7th District Station (Nasr City) - Masaken Dahshour,private bus,2.00,6.00
+GRN_G2,Koleyet Al Banat - Ain Shams University - Masaken Dahshour,private bus,2.00,2.59
+GT_lXm70bMWn54RrTwB2R,Al Nozha Al Gadida Station (Gesr El Suez Garage) - Ramses Station,microbus,9.50,28.50
+GXDzdgrpKw9Tm5MLKMFPP,Moneeb Station - Qasr Al Einy,microbus,16.00,8.00
+GZtwE0__sVe5sfdM8Hq45,Al Sayeda Aisha Station - Ramses Station,microbus,25.00,12.51
+GxHvz209T3KnqSnTEacs-,Moassasa Station - Ramses Station,microbus,15.00,45.00
+GxpEPsh9nVdgjod-tsOkv,Attaba - Helwan Metro,microbus,6.50,19.50
+H0VZrZgURbduJqQJM_OjZ,Ahmed Helmy Station - Badr Station (Sheikh Zayed),bus,2.00,1.00
+HRIoKLqyzSuLF2TLVXtja,10th of Ramadan Station - Abd Al Moneim Riad Station,bus,2.00,1.00
+HRKfVI0GjLKHq6o9ulFba,Abbasseya Station - Mazlaqan Al Deweqa,microbus,6.50,3.25
+HZd1EesltJ445uu9I6wbH,Awwel Al Zawya Al Hamra Station - Hadaek EL Kobba,microbus,4.00,2.00
+HgOOTYudP9JvGMJLgyyjz,Giza Square Station - Kit Kat Square Station,microbus,15.00,7.50
+Hjh1uRXEyzV0t-_S0vjaF,Abbasseya Station - Saqr Quraish Station,bus,1.00,0.50
+Hu_E85mwGGhJHvFmWrLch,Al Toub Al Ramly - Masaken Ain Shams Station,minibus,2.00,1.00
+I0McnHOUOXtn5nXDvkIuT,8th District (Nasr City) - Al tabba - Saft Al Laban,minibus,2.00,1.00
+IK0lxgoOk-xJleJOgnUIP,Bulaq Al Dakrur Station - Haram Mashaal Station,microbus,4.50,2.25
+IMRynqA53QmU-orlgoLIj,Mazallat Station - Roxy,microbus,38.00,26.24
+IQBYLZyf_eGY8fK3WVcR0,11th District (6th of October) - Hossary Station,suzuki,13.00,6.50
+IRzkagIluHAKgsFxr9c_Z,Abageyah - Warraq Al Arab (Cima),bus,2.00,1.00
+IYD6dwYtSHca6S9EV__lK,Basrawy - Mazallat Station,microbus,15.00,45.00
+IYilQT6atGwqzRh7MNJHd,Badrasheen Station - Giza Square Station,cooperative,1.00,0.89
+IbXTsW7yTra13ARwexIRz,Abageyah - Amiriya,bus,4.00,2.00
+IcpqTJSZNZXngGCgzW0-u,Fayda Kamel - Saqr Quraish Station,microbus,15.00,7.50
+Imw9VlP3uLpN1-7pXr_Qe,Isko - Masaken Al Shorouq,minibus,5.00,2.50
+J5A7VH01y0jYe8-oy58XV,Madinat Al Solb (Al Tibeen) - Ramses Station,bus,3.00,4.99
+JEYUgjN4DNooJRg88uMnU,Arab Al Tawaila - Attaba,minibus,3.00,1.50
+JFURIfkSZvjnSzWLlUZ65,Giza Square Station - Omraneyya Station,microbus,6.00,3.00
+JHK6gWh4wxS5zteB3hxbW,Al Nozha Al Gadida Station (Gesr El Suez Garage) - Arab Al Tawaila,microbus,8.50,22.34
+JZOWZGUVIlsyln-SJhGeB,10th District Station (Nasr City) - 8th District (Nasr City) - Al tabba,suzuki,24.00,12.00
+J_PqoU-hjIL1h8F626aNF,10th of Ramadan Station - Kafr Tohormos,minibus,3.00,1.50
+JiIqBjX2_cEbIJ6DrqtzH,1st Settlement Station (New Cairo) - Amr Ibn El Aas Station,minibus,3.50,1.75
+JktuaW0f3dvlZcs7mDGGu,Cairo Airport Station - Moassasa Station,bus,4.50,2.25
+JlzozxxL918inEWQTu3iJ,Al Zawya Al Hamra Station - Moneeb Station,bus,3.00,1.50
+JpiG_dcCCJW6ETMOdU8eq,Ahmed Helmy Station - Badr City,bus,3.00,1.50
+JyWtn3ABwFi8HtnOdZir3,Ard El Lewaa - Imbaba Station,microbus,5.00,2.50
+K9zBV4fj5NavAGCuGFD2i,Ahmed Helmy Station - Can Can 12th District (6th of October),bus,3.00,1.50
+KRWhc98g65P9U2MM4fs0A,Masaken Sheraton - Mazallat Station,minibus,3.50,1.75
+KZbzaf9cmgAB7KuFCo1MM,Ahmed Helmy Station - Zahraa Madinet Nasr,minibus,13.00,6.50
+KmVdHOhRfUX8cw29qR_Vo,Kerdasa Station - Saft Al Laban,suzuki,12.00,13.55
+L1,Metro Line 1,metro,17.00,17.00
+L1rMkXC2KSeHo-lMhLN3w,Imbaba Station - Kattameya (Mahmoudeya),bus,1.50,0.75
+L2,Metro Line 2,metro,21.50,21.50
+L3,Metro Line 3,metro,21.50,21.50
+L461chwDYnuXmkCJbl1Zk,Abou Al Reesh - Cairo Airport Station,minibus,2.00,1.00
+L6PArmxc9NFPD2d0aCCTb,Bigam - Masaken Sheraton,minibus,2.00,1.00
+LJ8W8lrawIvi_HQ_N_fRD,10th of Ramadan Station - Moneeb Station,microbus,15.00,7.50
+LNhgToq2DsZoXTXPK8G9d,Bulaq Al Dakrur Station - Nahda City Station,microbus,4.00,12.00
+LTPSVqGzJYucn9U0WTWQz,Mazallat Station - Zahraa Madinet Nasr,minibus,10.00,30.00
+Llp_ydR2tscD940jXryQU,10th District Station (Nasr City) - Moneeb Station,microbus,9.00,27.00
+LpHLg1FZnH9OcBTFfVwEs,Abd Al Moneim Riad Station - Isbiko Station,bus,1.00,3.00
+LpiM9b8bL-w2_OYYAi9OZ,Bohooth (Al Kobri Al Khashab) - Bulaq Al Dakrur Station,microbus,10.00,5.00
+LwkV1eodv1ID5E0MVkEGV,Giza Square Station - Hossary Station,microbus,12.00,6.00
+M72HU9kmUJZ6FhQHG_GpP,Al Sa'a Square Station - Ibrahim Bek,bus,5.00,8.01
+MSR_Ms4,Masaken Dahshour - Ramses Station,private bus,2.00,1.00
+MUrGLjBAM0T83fv3U3Mqa,Bulaq Al Dakrur Station - Haram Areesh (Sahl Hamza),microbus,6.00,3.00
+MXkuS2j7tp4MjRSbo-Q6f,10th of Ramadan Station - Salam Alexandria Station,microbus,20.50,10.26
+MfH-pfpTAl0OVRoWJgzRH,Attaba - Moassasa Station,bus,1.00,0.50
+MgUVI0pvMFijJFql58iLt,Al Omraneyya Al Gadida - Koleyet Al Banat - Ain Shams University,minibus,2.00,6.00
+MgUeZY5IH7DhXn9qFpvGl,Hadaek EL Kobba - Qism El Hadayek,microbus,15.00,10.23
+Ml8Z5Ycxg-taVluDdj9eh,Giza Square Station - Ibrahim Bek,bus,2.00,1.62
+N6IzAQa5E4U9mP-CLry9g,Cairo Airport Station - Mazallat Station,bus,3.00,1.50
+NQ9Wqx8QvnYzPFWEsHHiM,Hossary Station - Masaken Dahshour,suzuki,2.00,1.00
+NSy3ZsEBK5pZrZIyk51VL,Kilo 4 & Half Station - Kolleyet Al Zeraah (Cairo University),bus,2.50,1.25
+NUilWKiUS6Kx6c0X5hCYF,Alf Maskan Station - Roxy,microbus,20.00,10.01
+Nd26muQJqx48OOmDQvv7D,Al Zawya Al Hamra Station - Masaken Zeinhom Station,bus,3.50,1.75
+NpVyB3A8oXLi3GfGFKSwW,Imbaba Station - Remaya Station (New Mashaal),microbus,3.50,1.75
+NrOaoQJmSjyW5uQtfFt7p,Moneeb Station - Ramses Station,microbus,10.50,5.25
+NrXQrpcK2JA_IC7xpHfNm,6th District - 6th of October (Al Souq Al Qadeem) - Haram & Marioteya Station,microbus,12.00,6.00
+NsRadhTyf0r3kiWFf6VpA,Athar Al Naby - Khosous,minibus,3.00,1.50
+Nt3X7K8xH9fN8xUI0jtsl,Dar El Salam - Giza Square Station,microbus,8.50,4.25
+NvJsbLXSZ_OQTMe4A0Re6,7th District Station (Nasr City) - Al Magzar (Mariouteya),minibus,3.50,1.88
+NvP4fRLg68f35n6CvEdEj,Manshiyat Nasser Station - Moneeb Station,microbus,6.00,3.00
+OOILmjleFc1XPBnUjoK58,Ard El Lewaa - Bashtil El Balad,microbus,2.50,1.25
+OV9c3M2XEp7fizUlcqY26,10th District Station (Nasr City) - Alf Maskan Station,microbus,33.00,57.31
+OXsaA6ch0zWJIr-wsnU3M,Masaken Othman (Ezbet El Nakhl) - Moassaset Al Zakah,microbus,15.00,20.92
+OZAAPeChjNCYfhRh0ytYa,Al Sayeda Aisha Station - Kattameya (Mahmoudeya),microbus,2.50,1.25
+O__qyKz6kCZCjrNB-7OYX,Helwan Metro - Tibeen,microbus,6.50,3.54
+Ogi2rh_OlSM2h_wvvLGkk,Alf Maskan Station - Masaken Ain Shams Station,microbus,3.00,1.50
+OjdWYHiltgq6kjdcreFCA,Isko - Masaken Sheraton,minibus,7.00,21.00
+PBikgVF29mTLslC7tpYmN,Al Zawya Al Hamra Station - Khalafawy Square,microbus,12.00,6.00
+PDlizFncn7JYVajF5DkR9,Abou El Numrus - Shabramant,microbus,11.50,5.75
+PNtTPVJcmDWclAFZdvYD2,Alf Maskan Station - Arab Al Tawaila,suzuki,9.50,28.50
+P_B_8_6O001,10th District Station (6th of October) - Hossary Station,suzuki,5.00,2.50
+P_B_8_6O008,10th District Station (6th of October) - Hossary Station,suzuki,5.00,2.50
+P_B_8_6O009,6th District - 6th of October (Al Souq Al Qadeem) - Hossary Station,suzuki,5.00,2.50
+P_B_8_6O010,Dolce - Hossary Station,suzuki,5.00,2.50
+P_B_8_6O012,Hossary Station - Laylat Al Qadr Station,suzuki,5.00,2.50
+P_B_8_6O014,10th District Station (6th of October) - Magda Square,suzuki,5.00,2.50
+P_B_8_6O015,11th District (6th of October) - Magda Square,suzuki,5.00,2.50
+P_B_8_6O017,6th District - 6th of October (Al Souq Al Qadeem) - Al Motamayez Station,suzuki,5.00,2.50
+P_B_8_6O019,6th District - 6th of October (Al Souq Al Qadeem) - Laylat Al Qadr Station,suzuki,5.00,2.50
+P_B_8_6O020,Al Motamayez Station - Dolce,suzuki,5.00,2.50
+P_B_8_6O021,Al Motamayez Station - Laylat Al Qadr Station,suzuki,5.00,2.50
+P_B_8_6O025,7th District (6th of October) - Al Mostaqbal Entrance,suzuki,5.00,2.50
+P_B_8_6O026,7th District (6th of October) - Laylat Al Qadr Station,suzuki,5.00,2.50
+P_B_8_6O027,Industrial Zone 3 - Laylat Al Qadr Station,suzuki,5.00,2.50
+P_B_8_6O029,Dolce - Laylat Al Qadr Station,suzuki,5.00,2.50
+P_B_8_CA021,Al Sayeda Aisha Station - Zahraa Metro,suzuki,3.00,9.00
+P_B_8_CA046,Abou Al Reesh - Masaken Zeinhom Station,suzuki,5.00,2.50
+P_B_8_CA094,Ezbet Al Nakhl - New Marg Station,suzuki,5.00,2.50
+P_B_8_CA095,Al Marg Police - New Marg Station,suzuki,5.00,2.50
+P_B_8_CA097,Mohagreen (Ezbet Al Nakhl) - New Marg Station,suzuki,2.00,1.00
+P_B_8_CA098,10th of Ramadan Station - New Marg Station,suzuki,3.00,8.90
+P_B_8_CA099,El Warsha (Ezbet Al Nakhl) - New Marg Station,suzuki,5.00,2.50
+P_B_8_CA106,Al Nozha Al Gadida Station (Gesr El Suez Garage) - Masaken Ain Shams Station,suzuki,5.00,2.50
+P_B_8_CA107,Al Nozha Al Gadida Station (Gesr El Suez Garage) - Mazlaqan Ain Shams,suzuki,2.50,1.25
+P_B_8_CA148,Al Marg Police - Ezbet Al Nakhl,suzuki,4.00,11.91
+P_B_8_CA149,Abdullah El Refaey - Ezbet Al Nakhl,suzuki,5.00,15.00
+P_B_8_GZ014,Haram & Marioteya Station - Moneeb Station,suzuki,5.00,2.50
+P_B_8_GZ015,Giza Square Station - Haram & Marioteya Station,suzuki,1.00,3.00
+P_B_8_GZ047,Al Magzar (Mariouteya) - Moneeb Station,suzuki,5.00,2.50
+P_B_8_GZ060,Marioteya & Ring Rd - Moneeb Station,suzuki,5.00,2.50
+P_B_8_IC052,10th District Station (Nasr City) - New Cairo Academy,suzuki,5.00,2.50
+P_B_8_IC067,Gas (Banks Area) - Zahraa Metro,suzuki,5.00,15.00
+P_B_8_IC068,Gas (Banks Area) - Moneeb Station,suzuki,5.00,2.91
+P_B_8_IC070,1st Settlement Station (New Cairo) - Zahraa Madinet Nasr,suzuki,5.00,2.50
+P_B_8_IC073,Al Hamd Square Station - Moneeb Konayyesa,suzuki,5.00,15.00
+P_B_8_IG044,Mostorod Ring Rd - New Marg Station,suzuki,2.00,1.00
+P_B_8_NC002,Gas (Banks Area) - Ommal Square Station,suzuki,5.00,2.50
+P_B_8_NC005,Gas (Banks Area) - Traffic Department (Kattameya),suzuki,5.00,2.50
+P_B_8_NC006,FUE - Gas (Banks Area),suzuki,5.00,2.50
+P_B_8_NC010,Al Mostafa Mosque - Gas (Banks Area),suzuki,5.00,2.50
+P_B_8_NC011,Al Shabab Entrance - Gas (Banks Area),suzuki,5.00,2.50
+P_B_8_NC012,Gas (Banks Area) - Kattameya (Mahmoudeya),suzuki,5.00,2.50
+P_B_8_NC013,Al Hamd Square Station - Gas (Banks Area),suzuki,5.00,2.50
+P_B_8_NC014,Al Shabab Entrance - Kattameya (Mahmoudeya),suzuki,5.00,2.50
+P_B_8_NC015,Arabella Square Station - Kattameya (Mahmoudeya),suzuki,5.00,2.50
+P_B_8_NC016,Kattameya (Mahmoudeya) - New Cairo Academy,suzuki,5.00,2.50
+P_B_8_NC017,Al Hamd Square Station - Arabella Square Station,suzuki,5.00,2.50
+P_B_8_NC018,Arabella Square Station - New Cairo Academy,suzuki,5.00,2.50
+P_B_8_SZ005,Hyper 1 Station - Sheikh Zayed General Hospital,suzuki,5.00,2.50
+P_B_8_SZ006,Badr Station (Sheikh Zayed) - Zayed MM Terminal,suzuki,5.00,2.50
+P_B_8_SZ007,Badr Station (Sheikh Zayed) - Hyper 1 Station,suzuki,5.00,2.50
+P_B_8_SZ013,Hyper 1 Station - Zayed MM Terminal,suzuki,5.00,2.50
+P_O_14_6O021,Al Motamayez Station - Laylat Al Qadr Station,microbus,5.00,2.50
+P_O_14_6O029,Dolce - Laylat Al Qadr Station,microbus,5.00,2.50
+P_O_14_CA001,Al Sayeda Aisha Station - Darrasa,microbus,3.50,1.75
+P_O_14_CA002,Al Sayeda Aisha Station - Saqr Quraish Station,microbus,4.50,2.25
+P_O_14_CA004,Al Sayeda Aisha Station - Saqr Quraish Station,microbus,5.00,2.50
+P_O_14_CA005,Al Sayeda Aisha Station - Hadaba Wosta (Moqattam),microbus,4.00,5.16
+P_O_14_CA006,Abbasseya Station - Al Sayeda Aisha Station,microbus,1.50,0.75
+P_O_14_CA007,Al Sayeda Aisha Station - Isbiko Station,microbus,5.00,15.00
+P_O_14_CA009,Al Sayeda Aisha Station - Attaba,microbus,5.00,2.50
+P_O_14_CA010,Al Sayeda Aisha Station - Nahda City Station,microbus,2.00,6.00
+P_O_14_CA011,Al Banhawi - Al Sayeda Aisha Station,microbus,5.00,2.50
+P_O_14_CA014,Al Sayeda Aisha Station - Awwel Abbas,microbus,5.00,2.50
+P_O_14_CA015,Al Sayeda Aisha Station - Salam Alexandria Station,microbus,5.00,15.00
+P_O_14_CA017,Al Sayeda Aisha Station - Bab Al Shaaria Square,microbus,5.00,2.50
+P_O_14_CA019,Al Malek Al Saleh - Al Sayeda Aisha Station,microbus,1.50,0.75
+P_O_14_CA022,Al Sayeda Aisha Station - Madinat Al Bo'oth Al Eslamyya,microbus,5.00,2.50
+P_O_14_CA025,Alf Maskan Station - Al Nozha Al Gadida Station (Gesr El Suez Garage),microbus,5.00,2.50
+P_O_14_CA027,Alf Maskan Station - Matareya Square Station,microbus,5.00,2.50
+P_O_14_CA030,Alf Maskan Station - Mazlaqan Ain Shams,microbus,5.00,15.00
+P_O_14_CA031,Alf Maskan Station - Ezbet Al Nakhl,microbus,2.00,4.38
+P_O_14_CA032,Ain Shams Metro - Alf Maskan Station,microbus,4.00,12.00
+P_O_14_CA033,Alf Maskan Station - Nahda City Station,microbus,1.00,0.50
+P_O_14_CA036,8th District (Nasr City) - Al tabba - Alf Maskan Station,microbus,2.00,1.00
+P_O_14_CA040,Alf Maskan Station - Al Sheikh Mansour,microbus,4.00,4.62
+P_O_14_CA047,Abou Al Reesh - Matbaa Station,microbus,3.00,9.00
+P_O_14_CA048,Abou Al Reesh - Ahmed Maher Hospital,microbus,5.00,2.50
+P_O_14_CA049,Abou Al Reesh - Dar El Salam,microbus,4.00,2.00
+P_O_14_CA051,10th District Station (Nasr City) - New Marg Station,microbus,0.50,0.25
+P_O_14_CA053,10th District Station (Nasr City) - Zahraa Madinet Nasr,microbus,5.00,2.50
+P_O_14_CA056,10th District Station (Nasr City) - 10th of Ramadan Station,microbus,0.50,0.25
+P_O_14_CA058,Horia Square - Saqr Quraish Station,microbus,5.00,2.50
+P_O_14_CA061,Arab Maadi Station - Saqr Quraish Station,microbus,2.00,1.00
+P_O_14_CA063,Rabaah Al Adaweya Mosque - Saqr Quraish Station,microbus,5.00,2.50
+P_O_14_CA064,10th of Ramadan Station - Saqr Quraish Station,microbus,3.00,1.50
+P_O_14_CA066,Al Zawya Al Hamra Station - Hadaek EL Kobba,microbus,2.00,1.00
+P_O_14_CA067,Al Zawya Al Hamra Station - Ghamra Station,microbus,1.50,4.50
+P_O_14_CA068,Al Zawya Al Hamra Station - Mazallat Station,microbus,2.00,1.00
+P_O_14_CA071,Abboud - Al Zawya Al Hamra Station,microbus,1.50,0.75
+P_O_14_CA072,Ahmed Helmy Station - Arab Maadi Station,microbus,1.00,0.50
+P_O_14_CA075,Helwan Station - Zahraa Madinet Nasr,microbus,5.00,2.64
+P_O_14_CA076,Awwel Makram Ebeid - Helwan Station,microbus,0.50,0.25
+P_O_14_CA077,Helwan Station - Tibeen,microbus,5.00,3.01
+P_O_14_CA078,10th of Ramadan Station - Helwan Station,microbus,2.50,1.25
+P_O_14_CA081,Al Nozha Al Gadida Station (Gesr El Suez Garage) - Al Sa'a Square Station,microbus,1.00,0.50
+P_O_14_CA082,Al Sa'a Square Station - Matareya Square Station,microbus,3.50,1.75
+P_O_14_CA083,Al Sa'a Square Station - Ramses Station,microbus,1.00,0.50
+P_O_14_CA084,7th District Station (Nasr City) - Hadaba Wosta (Moqattam),microbus,4.50,2.25
+P_O_14_CA085,7th District Station (Nasr City) - Hadaek EL Kobba,microbus,2.00,1.00
+P_O_14_CA086,7th District Station (Nasr City) - Ramses Station,microbus,2.00,1.00
+P_O_14_CA087,7th District Station (Nasr City) - Ramses Station,microbus,5.00,2.50
+P_O_14_CA088,7th District Station (Nasr City) - Ghamra Station,microbus,5.00,2.50
+P_O_14_CA089,7th District Station (Nasr City) - Qism El Hadayek,microbus,3.00,1.50
+P_O_14_CA090,7th District Station (Nasr City) - Abboud,microbus,1.50,0.75
+P_O_14_CA091,Al Nozha Al Gadida Station (Gesr El Suez Garage) - Masaken Sheraton,microbus,3.00,1.50
+P_O_14_CA092,New Marg Station - Zahraa Madinet Nasr,microbus,1.00,0.50
+P_O_14_CA097,Mohagreen (Ezbet Al Nakhl) - New Marg Station,microbus,5.00,15.00
+P_O_14_CA100,Kafr Al Shurafa - New Marg Station,microbus,3.00,2.51
+P_O_14_CA108,Al Nozha Al Gadida Station (Gesr El Suez Garage) - Mazlaqan Ain Shams,microbus,5.00,2.50
+P_O_14_CA109,Al Nozha Al Gadida Station (Gesr El Suez Garage) - Nahda City Station,microbus,2.00,1.00
+P_O_14_CA112,Abbasseya Station - Masaken Ain Shams Station,microbus,1.00,0.50
+P_O_14_CA115,Abbasseya Station - Manshiyat Nasser Station,microbus,2.00,6.00
+P_O_14_CA116,Abbasseya Station - Manshiyat Nasser Station,microbus,2.00,6.00
+P_O_14_CA117,Masaken Ain Shams Station - Matareya Square Station,microbus,1.00,0.50
+P_O_14_CA118,Matareya Square Station - Mostorod Station,microbus,0.50,0.25
+P_O_14_CA119,Awwel Al Zawya Al Hamra Station - Matareya Square Station,microbus,3.00,1.50
+P_O_14_CA120,Matareya Square Station - Mazlaqan Ain Shams,microbus,5.00,2.50
+P_O_14_CA126,Kilo 4 & Half Station - Matareya Square Station,microbus,2.50,1.25
+P_O_14_CA129,Ghamra Station - Masaken Ain Shams Station,microbus,5.00,2.50
+P_O_14_CA130,Korba - Masaken Ain Shams Station,microbus,2.00,1.00
+P_O_14_CA131,Al Banhawi - Isbiko Station,microbus,2.00,1.00
+P_O_14_CA133,Helwan Metro - Zahraa Madinet Nasr,microbus,5.00,2.50
+P_O_14_CA135,Helwan Post Office - Ramses Station,microbus,0.50,0.25
+P_O_14_CA137,Helwan Metro - Ramses Station,microbus,0.50,0.25
+P_O_14_CA139,Hadayeq Helwan - Helwan Metro,microbus,5.00,7.25
+P_O_14_CA140,Helwan Metro - Tibeen,microbus,5.00,2.50
+P_O_14_CA141,10th of Ramadan Station - Helwan Metro,microbus,3.00,1.50
+P_O_14_CA142,Abboud - Helwan Metro,microbus,0.50,0.25
+P_O_14_CA143,Awwel Al Zawya Al Hamra Station - Hadaek EL Kobba,microbus,5.00,2.50
+P_O_14_CA146,Awwel Al Zawya Al Hamra Station - Khalafawy Square,microbus,5.00,2.50
+P_O_14_CA147,Abboud - Awwel Al Zawya Al Hamra Station,microbus,5.00,2.50
+P_O_14_CA150,Attaba - Ramses Station,microbus,5.00,2.50
+P_O_14_CA151,Nahda City Station - Ramses Station,microbus,2.00,6.00
+P_O_14_CA152,Ramses Station - Sharabeya,microbus,4.00,2.00
+P_O_14_CA154,Awwel Abbas - Ramses Station,microbus,5.00,2.50
+P_O_14_CA155,10th of Ramadan Station - Ramses Station,microbus,1.00,3.00
+P_O_14_CA156,Koleyet Al Banat - Azhar University - Ramses Station,microbus,2.50,1.25
+P_O_14_CA157,Abboud - Ramses Station,microbus,1.00,3.00
+P_O_14_CA159,Mazlaqan Al Deweqa - Nahda City Station,microbus,1.50,4.50
+P_O_14_CA160,Al Banhawi - Salam Alexandria Station,microbus,3.00,9.00
+P_O_14_CA161,10th of Ramadan Station - Al Banhawi,microbus,2.00,1.00
+P_O_14_CA162,8th District (Nasr City) - Al tabba - Awwel Makram Ebeid,microbus,1.50,0.75
+P_O_14_CA163,10th of Ramadan Station - Awwel Makram Ebeid,microbus,5.00,2.50
+P_O_14_CA164,Ahmed Maher Hospital - Dar El Salam,microbus,5.00,2.50
+P_O_14_CA165,Abboud - Mazallat Station,microbus,5.00,2.50
+P_O_14_CA167,Rabaah Al Adaweya Mosque - Salam Alexandria Station,microbus,5.00,2.50
+P_O_14_CA169,10th of Ramadan Station - Awwel Abbas,microbus,4.00,2.00
+P_O_14_CA170,10th of Ramadan Station - Salam Alexandria Station,microbus,2.00,1.00
+P_O_14_CA171,10th of Ramadan Station - Manshiyat Nasser Station,microbus,1.00,3.00
+P_O_14_CA173,Helmeyet El Zaitoun Metro - Kilo 4 & Half Station,microbus,1.00,0.50
+P_O_14_CA174,Fayda Kamel - Maadi Metro Station,microbus,5.00,15.00
+P_O_14_CA175,Abboud - Roxy,microbus,2.00,1.00
+P_O_14_GZ002,Imbaba Station - Remaya Station (New Mashaal),microbus,1.50,0.75
+P_O_14_GZ004,Abou Rawwash - Haram Mashaal Station,microbus,4.00,7.30
+P_O_14_GZ005,Haram Mashaal Station - Moneeb Station,microbus,5.00,2.50
+P_O_14_GZ007,Dandy Mall - Lebanon Square Station,microbus,5.00,2.50
+P_O_14_GZ010,Imbaba Station - Lebanon Square Station,microbus,5.00,2.50
+P_O_14_GZ014,Haram & Marioteya Station - Moneeb Station,microbus,2.00,1.00
+P_O_14_GZ016,Al Warraq Station - Imbaba Station,microbus,2.00,1.00
+P_O_14_GZ017,Al Warraq Station - Giza Square Station,microbus,2.00,4.18
+P_O_14_GZ018,Moneeb Station - Remaya Square,microbus,2.00,3.37
+P_O_14_GZ021,Bohooth (Al Kobri Al Khashab) - Madinat Al Talaba (Imbaba),microbus,5.00,2.95
+P_O_14_GZ022,Bohooth (Al Kobri Al Khashab) - Faisal St & Ring Rd,microbus,4.00,2.04
+P_O_14_GZ023,Bohooth (Al Kobri Al Khashab) - Imbaba Station,microbus,5.00,2.50
+P_O_14_GZ024,Ard El Lewaa - Bohooth (Al Kobri Al Khashab),microbus,5.00,2.50
+P_O_14_GZ026,Bulaq Al Dakrur Station - Nahia,microbus,5.00,2.50
+P_O_14_GZ030,Abou Rawwash - Akher Faisal,microbus,5.00,2.50
+P_O_14_GZ032,Kerdasa Station - Nahia,microbus,5.00,9.59
+P_O_14_GZ033,Al Wehda Imbaba (Al Bohi) - Kit Kat Square Station,microbus,2.00,3.48
+P_O_14_GZ034,Akher Faisal - Imbaba Station,microbus,1.00,2.55
+P_O_14_GZ035,Awsim - Kit Kat Square Station,microbus,3.00,2.33
+P_O_14_GZ037,Barageel St - Kit Kat Square Station,microbus,4.00,4.34
+P_O_14_GZ040,Badrasheen Station - Hawamdeyya,microbus,4.50,2.25
+P_O_14_GZ041,Badrasheen Station - Mazghuna,microbus,3.00,1.50
+P_O_14_GZ042,Badrasheen Station - Moneeb Station,microbus,3.00,9.00
+P_O_14_GZ043,26th of July & Ring Rd - Moneeb Station,microbus,5.00,2.50
+P_O_14_GZ045,Imbaba Station - Qawmeya Arabeya,microbus,5.00,2.50
+P_O_14_GZ048,El Kafr (Birak Al Khiyam) - Nahia,microbus,5.00,2.50
+P_O_14_GZ049,Faisal Tawabek - Giza Square Station,microbus,3.00,1.50
+P_O_14_GZ052,Ard El Lewaa - Bashtil El Balad,microbus,3.00,1.50
+P_O_14_GZ055,Moneeb Station - Shabramant,microbus,4.50,13.50
+P_O_14_GZ057,Dokki - Znen (Awwel Al Eshreen),microbus,5.00,2.50
+P_O_14_GZ059,Mazghuna - Moneeb Station,microbus,5.00,5.52
+P_O_14_GZ060,Marioteya & Ring Rd - Moneeb Station,microbus,5.00,2.50
+P_O_14_IC001,Al Sayeda Aisha Station - Gas (Banks Area),microbus,5.00,2.50
+P_O_14_IC002,Al Sayeda Aisha Station - Ommal Square Station,microbus,5.00,2.50
+P_O_14_IC003,Al Hamd Square Station - Al Sayeda Aisha Station,microbus,5.00,2.50
+P_O_14_IC004,Al Sayeda Aisha Station - Kattameya Church,microbus,5.00,2.50
+P_O_14_IC005,Mehwar & Alex Desert Rd - Smart Village,microbus,5.00,2.50
+P_O_14_IC007,Hossary Station - Lebanon Square Station,microbus,5.00,2.50
+P_O_14_IC008,Helwan Station - Hossary Station,microbus,5.00,15.00
+P_O_14_IC011,Hossary Station - New Marg Station,microbus,5.00,2.50
+P_O_14_IC012,Hossary Station - Zahraa Madinet Nasr,microbus,5.00,2.50
+P_O_14_IC013,Hossary Station - Ramses Station,microbus,5.00,2.50
+P_O_14_IC014,Awwel Makram Ebeid - Hossary Station,microbus,5.00,2.50
+P_O_14_IC015,Hossary Station - Imbaba Station,microbus,5.00,2.50
+P_O_14_IC016,Hossary Station - Moassasa Station,microbus,5.00,2.50
+P_O_14_IC017,Hossary Station - Moneeb Station,microbus,5.00,2.50
+P_O_14_IC018,Giza Square Station - Hossary Station,microbus,5.00,2.50
+P_O_14_IC020,10th District Station (Nasr City) - Gas (Banks Area),microbus,5.00,2.50
+P_O_14_IC021,Gas (Banks Area) - Saqr Quraish Station,microbus,5.00,2.50
+P_O_14_IC022,Gas (Banks Area) - Helwan Station,microbus,5.00,2.50
+P_O_14_IC023,Gas (Banks Area) - Ramses Station,microbus,5.00,2.97
+P_O_14_IC026,New Marg Station - Rawda Mosque (Obour),microbus,5.00,2.50
+P_O_14_IC027,10th of Ramadan Station - Rawda Mosque (Obour),microbus,5.00,2.50
+P_O_14_IC028,Mehwar & Alex Desert Rd - Remaya Station (New Mashaal),microbus,5.00,2.50
+P_O_14_IC029,10th District Station (Nasr City) - Ommal Square Station,microbus,5.00,2.50
+P_O_14_IC033,New Marg Station - Shabab (Obour),microbus,5.00,2.50
+P_O_14_IC034,10th of Ramadan Station - Shabab (Obour),microbus,5.00,2.50
+P_O_14_IC036,Alf Maskan Station - Al Hamd Square Station,microbus,5.00,8.10
+P_O_14_IC037,Alf Maskan Station - Al Shorouq Academy Station,microbus,5.00,2.50
+P_O_14_IC038,Mehwar & Alex Desert Rd - Sphinx Airport,microbus,5.00,2.50
+P_O_14_IC039,Mehwar & Alex Desert Rd - Remaya Square,microbus,5.00,2.50
+P_O_14_IC040,Mehwar & Alex Desert Rd - Moassasa Station,microbus,5.00,15.00
+P_O_14_IC041,10th District Station (Nasr City) - FUE,microbus,5.00,2.50
+P_O_14_IC043,FUE - Moneeb Station,microbus,5.00,2.50
+P_O_14_IC044,New Marg Station - Rehab - Gate 13 - 12,microbus,5.00,2.50
+P_O_14_IC045,Rehab - Gate 13 - 12 - Zahraa Madinet Nasr,microbus,5.00,2.50
+P_O_14_IC047,Laylat Al Qadr Station - Lebanon Square Station,microbus,5.00,2.50
+P_O_14_IC048,10th District Station (Nasr City) - Rehab - Gate 6,microbus,5.00,2.50
+P_O_14_IC049,10th District Station (Nasr City) - 1st Settlement Station (New Cairo),microbus,5.00,2.50
+P_O_14_IC050,10th District Station (Nasr City) - Al Shabab Entrance,microbus,5.00,2.50
+P_O_14_IC051,10th District Station (Nasr City) - New Cairo Court Station,microbus,5.00,2.50
+P_O_14_IC053,Gas (Banks Area) - Saqr Quraish Station,microbus,5.00,2.50
+P_O_14_IC054,Ahmed Helmy Station - Badr City,microbus,1.00,0.50
+P_O_14_IC056,6th District - 6th of October (Al Souq Al Qadeem) - Hyper 1 Station,microbus,5.00,2.50
+P_O_14_IC057,6th District - 6th of October (Al Souq Al Qadeem) - Ramses Station,microbus,5.00,2.50
+P_O_14_IC059,6th District - 6th of October (Al Souq Al Qadeem) - Moneeb Station,microbus,5.00,2.50
+P_O_14_IC060,6th District - 6th of October (Al Souq Al Qadeem) - Giza Square Station,microbus,5.00,2.50
+P_O_14_IC061,Gas (Banks Area) - Haram & Marioteya Station,microbus,5.00,2.50
+P_O_14_IC063,Haram & Marioteya Station - Megawra 11 (15th of May),microbus,0.50,0.25
+P_O_14_IC066,10th of Ramadan Station - Al Hegaz (Obour Police ),microbus,5.00,2.50
+P_O_14_IC068,Gas (Banks Area) - Moneeb Station,microbus,5.00,2.50
+P_O_14_IC071,15th of May - Helwan Metro,microbus,2.00,3.58
+P_O_14_IC072,15th of May - Helwan Metro,microbus,5.00,2.50
+P_O_14_IC074,Hyper 1 Station - New Marg Station,microbus,5.00,2.50
+P_O_14_IC076,Laylat Al Qadr Station - New Marg Station,microbus,5.00,2.50
+P_O_14_IC078,10th of Ramadan Station - Al Shorouq Water,microbus,5.00,2.50
+P_O_14_IC079,Abbasseya Station - Megawra 3 (15th of May),microbus,1.00,3.00
+P_O_14_IC081,Dandy Mall - Hyper 1 Station,microbus,5.00,2.50
+P_O_14_IC082,Hyper 1 Station - Ramses Station,microbus,5.00,15.00
+P_O_14_IC083,Hyper 1 Station - Qawmeya Arabeya,microbus,5.00,2.50
+P_O_14_IC085,Haram Mashaal Station - Hyper 1 Station,microbus,5.00,2.50
+P_O_14_IC086,Hyper 1 Station - Moneeb Station,microbus,5.00,2.50
+P_O_14_IC089,Al Hamd Square Station - Moneeb Station,microbus,5.00,2.50
+P_O_14_IC090,10th of Ramadan City - Al Shorouq Academy Station,microbus,5.00,2.50
+P_O_14_IC091,Al Shorouq Academy Station - Awwel Makram Ebeid,microbus,5.00,15.00
+P_O_14_IC092,10th of Ramadan Station - Al Shorouq Academy Station,microbus,5.00,2.50
+P_O_14_IC093,Laylat Al Qadr Station - Ramses Station,microbus,5.00,2.50
+P_O_14_IC094,Imbaba Station - Laylat Al Qadr Station,microbus,5.00,2.50
+P_O_14_IC095,Laylat Al Qadr Station - Moassasa Station,microbus,5.00,2.50
+P_O_14_IC096,Haram Mashaal Station - Laylat Al Qadr Station,microbus,5.00,2.50
+P_O_14_IC097,Giza Square Station - Laylat Al Qadr Station,microbus,5.00,2.50
+P_O_14_IC100,Kolleyet Al Zeraah (Ain Shams University) - Obour Market,microbus,4.00,12.00
+P_O_14_IC102,Badr City - Moneeb Station,microbus,2.00,1.00
+P_O_14_IG006,New Marg Station - Remaya Station (New Mashaal),microbus,1.00,0.50
+P_O_14_IG009,Bulaq Al Dakrur Station - Isaaf,microbus,4.00,2.00
+P_O_14_IG010,Al Wehda Imbaba (Al Bohi) - Isaaf,microbus,5.00,15.00
+P_O_14_IG012,Abd Al Moneim Riad Station - Al Warraq Station,microbus,1.00,1.92
+P_O_14_IG015,Abd Al Moneim Riad Station - Faisal St & Ring Rd,microbus,3.00,1.50
+P_O_14_IG018,Abd Al Moneim Riad Station - Moassasa Station,microbus,5.00,2.50
+P_O_14_IG020,Abou Al Reesh - Cairo University,microbus,5.00,2.50
+P_O_14_IG021,Abou Al Reesh - Giza Square Station,microbus,4.00,2.00
+P_O_14_IG022,Haram Mashaal Station - Ramses Station,microbus,0.50,0.25
+P_O_14_IG023,Awwel Makram Ebeid - Haram Mashaal Station,microbus,1.00,3.00
+P_O_14_IG024,Haram Mashaal Station - Moassasa Station,microbus,2.50,7.50
+P_O_14_IG027,10th District Station (Nasr City) - Moneeb Station,microbus,1.00,0.50
+P_O_14_IG028,Haram & Marioteya Station - Saqr Quraish Station,microbus,5.00,12.78
+P_O_14_IG031,7th District Station (Nasr City) - Kolleyet Al Zeraah (Ain Shams University),microbus,1.00,3.00
+P_O_14_IG034,Arab Maadi Station - Haram & Marioteya Station,microbus,4.00,2.00
+P_O_14_IG036,Haram & Marioteya Station - Nasr St,microbus,1.00,3.00
+P_O_14_IG037,10th of Ramadan Station - Haram & Marioteya Station,microbus,1.00,0.50
+P_O_14_IG039,Al Warraq Station - Attaba,microbus,0.50,0.25
+P_O_14_IG041,New Marg Station - Remaya Square,microbus,2.50,1.25
+P_O_14_IG042,New Marg Station - Qalyoub Exit,microbus,2.00,1.00
+P_O_14_IG044,Mostorod Ring Rd - New Marg Station,microbus,1.50,0.75
+P_O_14_IG046,Abou Zaabal - New Marg Station,microbus,1.00,3.00
+P_O_14_IG050,Moneeb Station - Zahraa Madinet Nasr,microbus,1.50,4.50
+P_O_14_IG051,Ramses Station - Remaya Square,microbus,5.00,14.32
+P_O_14_IG056,Kolleyet Al Zeraah (Ain Shams University) - Mostorod Station,microbus,5.00,15.00
+P_O_14_IG057,Attaba - Kerdasa Station,microbus,1.00,0.51
+P_O_14_IG058,Kerdasa Station - Qasr Al Einy,microbus,5.00,15.00
+P_O_14_IG060,Ramses Station - Warraq Al Arab (Cima),microbus,5.00,2.50
+P_O_14_IG061,Ramses Station - Warraq Al Arab (Cima),microbus,5.00,15.00
+P_O_14_IG065,Kolleyet Al Zeraah (Ain Shams University) - Ramses Station,microbus,5.00,15.00
+P_O_14_IG066,Moassasa Station - Ramses Station,microbus,5.00,2.50
+P_O_14_IG068,Giza Square Station - Ramses Station,microbus,5.00,2.50
+P_O_14_IG073,Attaba - Filfil Mosque (Bashtil),microbus,1.00,0.50
+P_O_14_IG075,Imbaba Station - Nahda City Station,microbus,5.00,15.00
+P_O_14_IG076,Moassasa Station - Nahda City Station,microbus,2.00,1.00
+P_O_14_IG078,Badrasheen Station - Tibeen,microbus,4.00,2.00
+P_O_14_IG082,Mazallat Station - Orabi Bridge,microbus,3.00,1.50
+P_O_14_IG083,Imbaba Station - Mazallat Station,microbus,3.50,1.75
+P_O_14_IG084,Mazghuna - Tibeen,microbus,1.50,0.75
+P_O_14_IG085,10th of Ramadan Station - Khanka,microbus,1.00,0.50
+P_O_14_IG086,10th of Ramadan Station - Khanka,microbus,2.00,2.06
+P_O_14_IG087,10th of Ramadan Station - Mostorod Ring Rd,microbus,2.00,1.00
+P_O_14_IG088,Bab Al Shaaria Square - Ring Rd Exit to Khosous,microbus,2.00,6.00
+P_O_14_IG089,Qasr Al Einy - Znen (Awwel Al Eshreen),microbus,4.00,2.00
+P_O_14_IG090,10th of Ramadan Station - Imbaba Station,microbus,4.00,2.00
+P_O_14_IG092,10th of Ramadan Station - Moassasa Station,microbus,1.50,4.50
+P_O_14_IG093,10th of Ramadan Station - Marioteya & Ring Rd,microbus,1.00,0.50
+P_O_14_IG096,Fayda Kamel - Giza Square Station,microbus,5.00,2.50
+P_O_14_IG097,Al Sayeda Zeinab - Giza Square Station,microbus,5.00,2.50
+P_O_14_QA004,Om Bayoumi (Mintay) - Orabi Bridge,microbus,3.00,9.00
+P_O_14_QA006,Abou Zaabal - Khanka,microbus,2.00,1.00
+P_O_14_SZ010,Hyper 1 Station - Zayed 2000,microbus,5.00,2.50
+Plpoxm6EKpqHluA67UbO1,Attaba - Qalyoub,bus,7.00,3.50
+PnnpvX60X8WaRSAtq6_q1,Bulaq Al Dakrur Station - Cairo Airport Station,bus,3.00,1.50
+PtTt3WzbrwwaHofgpaVMj,Kolleyet Al Zeraah (Ain Shams University) - Mostorod Station,cooperative,60.00,33.05
+Q5-FZBUpurX-iyo6h4cmv,Abd Al Moneim Riad Station - Al Shorouq,bus,1.50,0.75
+QAtNnDbICPuNWmtoKicmy,Al Sayeda Nafeesa - Khosous,minibus,3.00,1.50
+QD4B-vIsagxeF82oSJvMs,Al Bassous - Moassasa Station,microbus,14.00,8.85
+QORyzDKyscDKk9XRt8ZYZ,Isbiko Station - Nahda City Station,microbus,8.00,4.00
+QeibrVPEcAQDuGbYNqK3W,Alf Maskan Station - Al Nozha Al Gadida Station (Gesr El Suez Garage),microbus,4.00,2.00
+RNWAMpjdKYvRHnfD_wR27,Abd Al Moneim Riad Station - Moneeb Station,bus,2.00,1.00
+RRrzHlEEvrgMUl0VtGTmU,1st Settlement Station (New Cairo) - Attaba,bus,2.00,1.00
+RSdIAdQiV_sN5aWHuOSsc,Amiriya - Hadaek EL Kobba,microbus,7.50,22.50
+Rid3J784c156sibqnTGhS,Attaba - Masaken Othman (Ezbet El Nakhl),minibus,2.00,1.00
+RpY93UNxhi5boOQu37j_C,Ahmed Helmy Station - Cairo Airport Station,bus,1.50,0.75
+Rq-eMK7w1Ht-mDd-Q_JC8,Abd Al Moneim Riad Station - Isbiko Station,bus,2.00,1.00
+RsaOPeERsjGuuC6Q-S_FU,Masaken Othman (Ezbet El Nakhl) - Matareya Square Station,cooperative,4.50,13.50
+RyRTkp5hY0SfFs9yKCDfN,Lebanon Square Station - Masaken Al Wehda,bus,2.00,1.00
+S7vV1gLrYMRDA3sRxXeNY,Ahmed Helmy Station - Moneeb Station,bus,4.00,2.00
+SI9aO3R9Vl4yBxUdPoO7K,Al Omraneyya Al Gadida - Al Warraq Station,minibus,3.00,3.64
+SijHB3MvvH7y5f_lh6hO3,Giza Square Station - Zahraa Metro,microbus,3.00,1.50
+Sox8uyw7SKydjtBoCTZlF,1st Settlement Station (New Cairo) - Dawaran Shubra Station,minibus,6.50,3.25
+Sw7KMUZPTGb_ZDHt4D-yr,Abd Al Moneim Riad Station - Masaken Al Shorouq,minibus,4.00,2.00
+T7BWm7IBJwclTVfKGA8P-,Abboud - Ramses Station,microbus,10.00,29.77
+T9Z1u1IkkEycKE6B_nakJ,Alf Maskan Station - Korba,microbus,20.00,10.01
+THrQu8qlfqIVjyIOU9nsp,Al Sayeda Aisha Station - Awwel Faisal,microbus,60.00,30.02
+TIlnDqafo-e2AVr35QCtj,10th District Station (Nasr City) - Hadaba Wosta (Moqattam),microbus,19.50,9.76
+Tpa0A12goEVH-sdvNU4pa,Abbasseya Station - Matbaa Station,bus,3.00,1.50
+TwtquEbhxXg7lLUiammd0,Abbasseya Station - Helwan Station,microbus,9.00,4.50
+U12iA-JAJn3HecabkdSeW,Al Warraq Station - Imbaba Station,cooperative,22.00,13.18
+U1qTC-v8kA9-Rkit2YfDm,Alf Maskan Station - Arab Al Tawaila,microbus,20.00,10.01
+UIbJAHRCDRcPVxtylKdP1,Abd Al Moneim Riad Station - Helwan Post Office,microbus,15.00,11.22
+UYpQshWZml8TRw8pbOOWx,Al Magzar (Mariouteya) - Marioteya & Ring Rd,suzuki,19.50,9.75
+UkiuAl8JoV2LRVvfwCXZF,10th of Ramadan Station - Awwel Al Zawya Al Hamra Station,cooperative,2.00,1.00
+UlGkTZAhmtGHkhn8Kdqap,10th of Ramadan Station - Helwan Station,microbus,12.00,6.00
+UqNUrY5nD-HVKa4Wl0Fi3,Filfil Mosque (Bashtil) - Isaaf,microbus,18.00,54.00
+UydKv2gM1kSDyx7u4jZIV,7th District Station (Nasr City) - Darrasa,bus,4.00,2.00
+VG85-qS5arY-IxZ4UXiop,Haram & Marioteya Station - Saqqara Traffic Office,microbus,10.50,8.09
+VGaQYovXuVb6WPYilc6D0,Bashtil - Saqr Quraish Station,minibus,2.50,1.31
+VP-_HJndaq3LK1Y8sWnFm,Abou Wafya - Saqr Quraish Station,bus,1.00,0.50
+Va6aQT0gwfU48MBTXdWwi,Arab Maadi Station - Maadi Metro Station,microbus,17.50,8.76
+VcyJ3Cygkrd6BpKY5hhzC,Basateen - Maadi Metro Station,microbus,12.00,6.00
+Vdn0kVuba4a9LxwlhEGiJ,Attaba - Ibrahim Bek,bus,4.50,13.50
+VjYEpD99WGuBFvH5Dw-gV,Bulaq Al Dakrur Station - Masaken Al Wehda,bus,4.00,2.00
+W4XrYxIpaEVrO-aOQjYMS,6th District - 6th of October (Al Souq Al Qadeem) - Abd Al Moneim Riad Station,bus,4.00,2.00
+WOzJvSlqkyu7lDJGuDjA2,Al Omraneyya Al Gadida - Amiriya,minibus,2.00,1.30
+WV58TZi5ulbDbGItj2u4E,10th of Ramadan Station - Wizarat District - New Administrative Capital,microbus,8.00,4.00
+WcBUjkdX_6SJfXXGp00S-,Abd Al Moneim Riad Station - Awwel Makram Ebeid,microbus,8.50,4.25
+X7OUnQkaUhlNHC3RmAKjb,Al Sayeda Aisha Station - Awwel Makram Ebeid,microbus,20.50,10.26
+XHoe5oRTlC1Ihm0e712t_,Abd Al Moneim Riad Station - Imbaba Station,microbus,2.00,1.00
+XJQVWOM0aIFhA0CTFaprI,Moassasa Station - Obour Market,microbus,13.00,39.00
+XXk6QOM27EiINNJVOjcue,Giza Square Station - Tagneed (Al Remaya),minibus,4.50,2.25
+Y-YHy-wjklAYFa_6LghGz,Abu Al Houl St - Moassasa Station,bus,4.00,2.00
+YC8mSQwzG7-Amd9rDuPR1,Bashtil El Balad - Kit Kat Square Station,microbus,13.00,6.50
+YDYZfl3PqeB6Fo4Ji9dpx,10th of Ramadan Station - Rabaah Al Adaweya Mosque,microbus,8.00,4.00
+YFvdbCU6C-OUVsvdiECzT,Abd Al Moneim Riad Station - Asmarrat,bus,2.00,1.00
+YIHTQhZhY68hR2EQjvlF-,Basateen - Moneeb Station,bus,1.00,0.50
+YOUm7rdzNVY6LFG9JKpHr,Helwan Station - Saqr Quraish Station,microbus,18.50,9.26
+YiqckBVvySeTMxSuhIb93,Abd Al Moneim Riad Station - Arab Maadi Station,microbus,40.00,20.41
+YlvolLQ1uzaw8eiT89HI2,Abbasseya Station - Warraq Al Arab (Cima),bus,2.50,1.25
+Ytv0dFG7V3erHcHr8CQG8,Abou Wafya - Basateen,bus,2.00,1.00
+YwAwwkJqjET3Y_3C9x3AO,Ramses Station - Warraq Al Arab (Cima),microbus,8.00,4.00
+YyMVnpFACm_b2uotE7GjR,10th of Ramadan Station - Matareya Square Station,microbus,5.50,2.75
+Z2RSwdOqb-nYzFdq9dXUL,Al Warraq Station - Moassasa Station,microbus,12.00,28.61
+ZGjX3QoD_ctqk3lvYrKDL,Bulaq Al Dakrur Station - Kilo 4 & Half Station,minibus,3.00,1.50
+Zl9qxNlqnCCOTNhz07iZt,Bulaq Al Dakrur Station - Moneeb Station,microbus,5.00,14.92
+ZpjJfGT2XablwK9bPaDxE,AUC Bus Station - Qism El Hadayek,bus,3.00,1.50
+ZqF0hj3CyZzVwb8YwhrN3,Awwel Al Zawya Al Hamra Station - New Marg Station,microbus,20.00,60.00
+Zy8zeMtNXeBpZrtvM4kDl,Al Sheikh Mansour - Matareya Square Station,cooperative,3.00,9.00
+_MAgxE7pFZU2v4vAiDGuz,Abd Al Moneim Riad Station - Cairo Airport Station,bus,2.50,1.25
+_kGwgRC-pycvUmse6VVvU,Kilo 4 & Half Station - Znen (Awwel Al Eshreen),minibus,3.00,1.50
+_u0ElwgPPD4gErsOC9Dtq,Ahmed Helmy Station - Matbaa Station,bus,3.00,1.50
+a4gnGzOuEjFFXiOYfTYg9,8th District (Nasr City) - Al tabba - Abd Al Moneim Riad Station,bus,3.00,1.50
+a857emSd0Eg9_C49Uly1i,Alf Maskan Station - Shabab (Obour),microbus,14.50,7.25
+aCYYi5ZrCwjmU6CuJ-peQ,1st Settlement Station (New Cairo) - Abou Wafya,minibus,3.50,10.50
+aJY-YEz8s6i0ojLZgEitA,Alf Maskan Station - Kilo 4 & Half Station,microbus,24.00,12.01
+aLrT5j0aQaI9mR_I4nxYy,Matareya Square Station - Mazallat Station,microbus,9.00,27.00
+aPqU-5Zq_31ywCFAxL2wE,Alf Maskan Station - Awwel Makram Ebeid,microbus,23.00,11.51
+aWV3f3TuFNL4Wo6tZP7KU,Lebanon Square Station - Saqr Quraish Station,bus,2.00,1.00
+avm32oXuwPxCT17sZkBf2,Moneeb Station - Qism El Hadayek,bus,4.00,2.00
+bIbrbTpxCAep4mS2L2FoJ,Moassasa Station - Remaya Station (New Mashaal),cooperative,1.00,0.50
+bPAOgrQbVCQOI58hPq8M2,Abou Wafya - Zahraa Madinet Nasr,minibus,5.00,2.50
+blJ-Wh52qAtvzY4CZegdj,Giza Square Station - Moneeb Station,microbus,25.00,60.00
+bn1tRMyVcFLKoJ48jSDDC,Ahmed Helmy Station - Lebanon Square Station,bus,1.00,0.58
+bvWwmlVRmaOh17E4NPADx,Bashtil - Masaken Zeinhom Station,minibus,4.50,2.25
+bxHMMd-JyQtEEVzZqhYxF,Imbaba Station - Qawmeya Arabeya,microbus,5.50,2.75
+c7dsOrHcVJ5TLsMxuO3XG,Amr Ibn El Aas Station - Masaken Ain Shams Station,bus,3.00,1.50
+c9cUCbuNGMusHnHEIT34g,Attaba - Bulaq Al Dakrur Station,bus,7.50,3.75
+cSajDgx0bM1XDy4LLTYL4,Koleyet Al Banat - Azhar University - Moneeb Station,bus,3.00,1.50
+cWtZ4nvWgHX7RWH24OAA1,1st Settlement Station (New Cairo) - Dawaran Shubra Station,minibus,3.00,1.50
+c_zrdXjQmBwztXf6Nw7jP,Imbaba Station - Moneeb Station,bus,1.00,0.50
+ctcoGGvDNd93MT5czSIi7,Al Warraq Station - Masaken Al Shorouq,minibus,2.50,1.25
+czcD_GDbPM3RYT-b_E4GE,Bohooth (Al Kobri Al Khashab) - Lebanon Square Station,microbus,3.00,1.50
+d-Goa1xpnuFiRnI_5i9Uy,Giza Square Station - Tagneed (Al Remaya),cooperative,12.00,36.00
+dGZEosc821pSF0MGiNb76,Alf Maskan Station - Al Sheikh Mansour,microbus,23.00,11.51
+dJf-9v2Gx-4ypC7DPKMUc,Amiriya - Masaken Zeinhom Station,bus,5.00,3.80
+dM98F5uCHLC-eVa5-BvJZ,Saqr Quraish Station - Zahraa Madinet Nasr,microbus,10.00,5.00
+dOSjy2LRc3erAam81oIco,Applied Arts - Cairo University - Kerdasa Station,microbus,15.00,7.50
+dX4GI-MLWfQt63dbt9LNY,3rd Settlement (New Cairo) - Moassasa Station,bus,4.00,2.00
+dZLGvivIWt6t7VSFtbMB9,Ahmed Helmy Station - Amiriya,bus,4.50,2.25
+db_dOwMf5RFl45eluXu_7,Moassasa Station - Qalaa Station,bus,2.00,1.00
+dbjKnrgfrSA1JY3LJPYuQ,7th District Station (Nasr City) - Ramses Station,microbus,10.50,5.25
+dzCVUSS3MpR4QRQ6vLCn5,Hadaba Wosta (Moqattam) - Mazallat Station,bus,3.50,1.75
+e1xAb2o6cgzGY9iNvA5aG,Abd Al Moneim Riad Station - Hossary Station,microbus,8.00,4.00
+e38x78tDVvSYikf-K2XLZ,Attaba - New Marg Station,minibus,2.00,1.00
+e8XSHfUauPfbEm5GI8uZB,Kilo 4 & Half Station - Madinat Al Talaba (Imbaba),minibus,6.50,3.25
+eMaHcYlisvFxLtiCbDGRM,Abd Al Moneim Riad Station - Amiriya,bus,5.00,2.50
+eNaYFATGV4nFM2ODEQGb5,Al Wehda Imbaba (Al Bohi) - Attaba,microbus,12.00,6.00
+eVbAOGbA9hx7lvF6qbJse,Attaba - Moassaset Al Zakah,bus,1.50,0.75
+eWiEGCcCP5bsCA6uPr2nY,Alf Masnaa - Moneeb Station,bus,2.00,1.00
+eZRgIovK0tJAVzmhR85GR,Moneeb Station - Remaya Station (New Mashaal),microbus,5.00,13.47
+egjPD6593CKn95Mk98b1K,Darrasa - Masaken Othman (Ezbet El Nakhl),minibus,2.50,1.25
+ej2ohQ-P0kTk-y-6MwMbM,Awwel Makram Ebeid - Helwan Station,microbus,11.50,34.50
+ejAVozyP784n-DqXuiW2U,Abd Al Moneim Riad Station - Basateen,bus,5.50,2.75
+epRYw8BYwgHH-RcYG5VZR,Al Omraneyya Al Gadida - Qism El Hadayek,bus,1.50,0.75
+eyQjmu5-Lb_ghG2yj7OUr,Imbaba Station - Kilo 4 & Half Station,minibus,3.50,9.79
+ezg_t81DPrRfiBGLI9GbE,Arab Al Tawaila - Matareya Square Station,microbus,24.00,12.01
+f3VyvIsE1IEeM5gDkzXhN,Ahmed Helmy Station - Mostorod Station,microbus,18.50,9.26
+fIX2H6I2zopxdtQs4KTWy,Arab Al Tawaila - Basateen,minibus,3.00,9.00
+fI_k2RnEr3Kvx-feFgZpe,Haram & Marioteya Station - Matbaa Station,microbus,20.00,60.00
+fKnTlCkWALIgjxXU63NNV,Haram & Marioteya Station - Shabramant,microbus,14.50,8.39
+fS9OIlGI6L05UA_VqIaSd,Ahmed Helmy Station - Cairo Airport Station,bus,3.00,1.50
+f_ndpqhZbBLRF7rSyRerB,Haram Areesh (Sahl Hamza) - Ramses Station,microbus,15.00,7.50
+fhoRkkZP1LuBccGcQ-lPf,Bigam - Moassasa Station,microbus,51.50,25.77
+foiu6unw8p8KJnIDFM5Xs,Moassasa Station - Qalyoub El Balad,microbus,8.00,23.83
+fuicPDe5V7A7QVMdRss5o,1st Settlement Station (New Cairo) - Moassasa Station,bus,2.00,1.00
+fwS4JbFtp5dtGtwMGqXBH,Al Sayeda Aisha Station - Haram & Marioteya Station,microbus,8.50,15.27
+gD54eeIS5drTlju1bVuOq,Masaken Sheraton - Saqr Quraish Station,minibus,3.00,1.50
+gcVLDRuFTONiBOvli2aQ8,Abou Al Reesh - Masaken Sheraton,minibus,2.50,1.25
+ghUS4XUgfmpDNLCwwFfTq,8th District (Nasr City) - Al tabba - Attaba,bus,2.00,1.00
+gwG-fhicbKS4E3iMRQz6P,Giza Square Station - Isko,minibus,5.00,2.58
+h2J_fjZiNjbt_8gzFSmzs,Lebanon Square Station - Smart Village,microbus,2.50,1.25
+h7v0GKemY5eE-eh4q1KCJ,Abd Al Moneim Riad Station - Al Nozha Al Gadida Station (Gesr El Suez Garage),bus,4.00,2.00
+h8hJSqxjvR_DV1rkw2S5k,Lebanon Square Station - Ramses Station,microbus,51.50,60.00
+hWB-y-hCqfdmkq-zh_JuY,Kattameya (Mahmoudeya) - Matbaa Station,bus,1.00,0.50
+hXNe26POoDE0MSAUxW0W_,Koleyet Al Banat - Ain Shams University - Mazallat Station,minibus,2.00,1.00
+hdBN4uzpUjTGN0vKzf9kW,Al Sayeda Aisha Station - Giza Square Station,microbus,12.00,6.00
+hnRdMePAiavyLNXrgXpgd,Al Sayeda Aisha Station - Basateen,microbus,7.00,3.50
+ht0GgjSAbF0kdmnExj5Yz,Kolleyet Al Zeraah (Ain Shams University) - Masaken Al Wehda,microbus,11.00,5.50
+hzSgTxcnjIdeldzq3BHu1,Attaba - Moneeb Station,bus,7.50,3.75
+iCZTu5NQScawKNksGO9uH,Khanka - New Marg Station,microbus,13.00,6.50
+iDpD8dsATU1Rs0Mdtlwor,Moassasa Station - Mostorod Station,microbus,24.00,12.01
+iMAKUgcl9tKwzLmwnFJLO,Giza Square Station - Hyper 1 Station,microbus,10.00,5.00
+iPmb6Kx9epuWwMHetjCnF,10th of Ramadan Station - Rabaah Al Adaweya Mosque,microbus,6.50,3.25
+iSJquE4a-hnmErov1zOQm,Bulaq Al Dakrur Station - Qism El Hadayek,bus,4.50,2.25
+igaGwMdEQ1Rm4tT_CEE2b,Attaba - Masaken Sheraton,minibus,1.50,0.75
+ijoblexYmIYN_Bo_iD_Wg,Abageyah - Masaken Al Wehda,bus,2.00,1.00
+ioDO0LtWeYfrWrZ16TFr5,8th District (Nasr City) - Al tabba - Al Omraneyya Al Gadida,minibus,3.00,9.00
+ivXdrHhB3_jqwPHGsvb9r,Ain Shams Metro - Al Nozha Al Gadida Station (Gesr El Suez Garage),microbus,4.00,2.00
+j0B0wGsqFxUkOptBjcLvx,Al Sayeda Nafeesa - Isko,minibus,6.00,18.00
+j7UPthklnvwZzR-_G5yRe,Kilo 4 & Half Station - Orabi Bridge,minibus,3.50,10.50
+jChkkQK1HtN-5QMYcjlUu,Awwel Makram Ebeid - Hadaek EL Kobba,microbus,1.00,0.50
+jIXHYKt1q-bq46OpP9z9c,1st Settlement Station (New Cairo) - Abd Al Moneim Riad Station,bus,2.50,1.25
+jt8i_WqEic-DbN7W3jQiM,Abbasseya Station - Warraq Al Arab (Cima),bus,4.00,2.00
+jtkYqK9oNBf7XcgtSYXPG,Imbaba Station - Nahda City Station,microbus,7.50,3.75
+kBtm-qZ0NnQ1idoAL_yfA,Darrasa - Imbaba Station,bus,3.00,1.50
+kRpR7tVa5mkJF71MQgxHN,10th of Ramadan Station - Hadaba Wosta (Moqattam),microbus,2.00,1.00
+k_9mWTTJJol46IWykMhrV,Abbasseya Station - Alf Maskan Station,microbus,12.00,26.92
+kmJvmozOqYl95wRijRLnL,Dawaran Shubra Station - Masaken Sheraton,minibus,7.50,21.00
+ktpntHMzg1dBhqPWG7ifu,Masaken Ain Shams Station - Matbaa Station,bus,2.00,1.00
+kv8R2uui-Di2K3gVwZO78,Giza Square Station - Hawamdeyya,microbus,10.00,30.00
+ky6MXHGj0HKPAoqxgFyyp,7th District Station (Nasr City) - Lebanon Square Station,bus,3.00,1.50
+lERFh__deEcw2uO7KdOxv,Haram & Marioteya Station - Moneeb Station,microbus,12.50,6.25
+lXdhO5SFzPueut3URDvPn,Abbasseya Station - Hadaba Wosta (Moqattam),bus,2.00,1.00
+ldy3O2UlQPWYA4Jj8vJgN,Abd Al Moneim Riad Station - Saqr Quraish Station,bus,3.00,1.50
+lnb3vDxVc9ZLbejDbwGIm,Abd Al Moneim Riad Station - Khosous,bus,2.00,1.00
+luITCTGk3nUs1odvaqf3p,Mazallat Station - Qalyoub El Balad,cooperative,13.00,8.55
+lvMyRSGX-pAwdUcOqYZqG,8th District (Nasr City) - Al tabba - Athar Al Naby,bus,2.00,1.00
+lzExfvE08FXIFTjkNJgv9,Maadi Metro Station - Saqr Quraish Station,microbus,19.50,9.76
+m9IKw8bdVfTvbKv5OgLgV,Al Sawah Square - Roxy,microbus,15.00,7.50
+mACiG8_tUrwcPtvZXP8Od,Amr Ibn El Aas Station - Mazallat Station,bus,2.50,1.25
+mArLEgVOmRmk2qjpXCcyb,Abbasseya Station - Matareya Square Station,microbus,10.50,5.25
+mFhgyri40omCemrCH5KSb,AUC Bus Station - New Marg Station,bus,3.00,1.50
+mJ3Uz3bPDk1tGlIZ2IIF1,Abbasseya Station - Lebanon Square Station,bus,5.50,2.75
+mNmLsNHPMlBfFhZRjrgK2,1st Settlement Station (New Cairo) - Imbaba Station,bus,2.00,1.00
+mQ36caejcbeqdwPrBveqE,6th District - 6th of October (Al Souq Al Qadeem) - Moassasa Station,bus,1.00,0.50
+mVQ0zufyJ93lZbi9DOTdP,7th District Station (Nasr City) - Alf Maskan Station,microbus,40.00,60.00
+mVZQtFYsUCVuagT7jiTQ-,8th District (Nasr City) - Al tabba - Masaken Al Wehda,minibus,6.50,3.27
+mrJT7Y9lx0AZq-7wl66cW,Abd Al Moneim Riad Station - Al Qanatir Al Khayriyyah,microbus,5.00,15.00
+mwUKKpciQEKn_H2kOT4BD,Giza Square Station - Znen (Awwel Al Eshreen),microbus,25.00,12.55
+n4ilqcRQ9yJVFWs-xSz-D,Abd Al Moneim Riad Station - Al Qanatir Al Khayriyyah,bus,2.00,1.00
+nOJ9PATzYJARWxEfkqu5L,Al Sayeda Nafeesa - Isko,minibus,4.50,13.50
+nPQFHmEKjUVtIvFp4H1KK,Hossary Station - Moassasa Station,microbus,12.00,6.00
+nQKW52Ox3zlyelPVrnuvw,1st Settlement Station (New Cairo) - Al Zawya Al Hamra Station,minibus,5.50,2.75
+ne9Df9bfGqa0RrCaPqNTA,Al Sayeda Aisha Station - Moneeb Station,microbus,6.50,16.85
+nf1dT47KvJP9Y2TD0As54,Awwel Makram Ebeid - Saqr Quraish Station,microbus,14.00,33.50
+nfGw_AtUWg704oRknN6oJ,1st Settlement Station (New Cairo) - Mazallat Station,minibus,8.00,4.00
+nhJyCrgCzEnJX58NfGuFk,Masaken Ain Shams Station - Znen (Awwel Al Eshreen),minibus,6.00,3.00
+oBfdc8gljJblvRbAa0dmX,10th District Station (Nasr City) - 7th District Station (Nasr City),microbus,10.00,5.00
+oVLz5uMkzuzBcOtlii3MM,Hadaek EL Kobba - Matareya Square Station,microbus,15.00,7.50
+oq0Kd02t351SYBTGRu4mX,Bigam - Masaken Al Shorouq,minibus,3.50,10.50
+p3-8qu3UivDvTp0cckEVG,Haram Talbeya - Kafr Tohormos,microbus,10.00,5.00
+pHXU8x5lS5GcVfRS1nUfp,8th District (Nasr City) - Al tabba - Abd Al Moneim Riad Station,minibus,9.00,4.50
+pVHOF8IJskNhngPjJTJY5,Abd Al Moneim Riad Station - Al Wehda Imbaba (Al Bohi),microbus,28.00,14.01
+qF9eq082_adr4tlPXHbat,Al Warraq Station - Kilo 4 & Half Station,minibus,2.00,3.43
+qZa_NLYmMwMD_p_1GWu_I,10th District Station (Nasr City) - New Marg Station,microbus,11.00,33.00
+r2vpERz_TL7ahX5F7dvh9,Al Warraq Station - Qalaa Station,bus,2.00,1.00
+r3Rn-Eht_A27WHh3b8Zn0,Attaba - Bashtil,microbus,4.00,2.00
+rIW1na7aSBeUGKSkhuuGI,10th District Station (Nasr City) - Awwel Makram Ebeid,microbus,33.00,16.51
+rN_2eW65vTEH6zLEx4HC1,10th of Ramadan Station - Alf Maskan Station,microbus,7.00,3.50
+rSzg2M_8gM0cX-PnDBpDS,Giza Square Station - Helwan Post Office,microbus,5.00,2.50
+r_aM8g8hbeCg_QnsOQXZh,Al Magzar (Mariouteya) - Masaken Al Wehda,bus,2.00,1.00
+rdpn6hzcA1xgiqwViabDy,Masaken Othman (Ezbet El Nakhl) - New Marg Station,suzuki,6.50,11.88
+rkJxL56Q3OKc76Ff6Pg8s,10th District Station (Nasr City) - Darrasa,bus,6.50,3.25
+rumnfrVLyA8ZA3JpTI5Ef,Bulaq Al Dakrur Station - Om Bayoumi (Mintay),bus,1.00,0.50
+ryPRB8CSZ4RJjvfbdXDC1,8th District (Nasr City) - Al tabba - Moneeb Station,bus,2.50,3.57
+sIt6Ay8Ghb65PsqmDHyii,8th District (Nasr City) - Al tabba - Madinat Al Talaba (Imbaba),minibus,8.50,4.25
+t-VkUnvixIVORTzsevcAZ,Amr Ibn El Aas Station - Bulaq Al Dakrur Station,bus,5.00,2.50
+tChScy_qLlcoN-TeOox9G,Ain Shams Metro - Masaken Ain Shams Station,microbus,7.00,21.00
+tOuRwi8SSInQQJ7Kbq7O1,Dandy Mall - Remaya Station (New Mashaal),microbus,15.00,7.50
+tVSIeyuK_trcKCgwVwM1B,Hawamdeyya - Moneeb Station,microbus,15.00,7.50
+tg7Ig_oSMPD5Nr6tlRuK4,Dawaran Shubra Station - Kattameya (Mahmoudeya),minibus,2.00,1.00
+tr5C-Vao_XTCqFPXm-mE5,Bulaq Al Dakrur Station - Kilo 4 & Half Station,minibus,2.00,1.00
+tywNfVmg7Vw0gAzy8NLvu,Haram & Marioteya Station - Hossary Station,microbus,8.50,4.25
+u02rskAm9s9jHxaOs9NhQ,8th District (Nasr City) - Al tabba - Ahmed Helmy Station,bus,2.00,1.00
+uN-UtT1I06zo3gDqUuEn8,Bashtil - Darrasa,bus,3.00,1.50
+uPQepJdL4bjoI0R7J9XKz,Athar Al Naby - Bulaq Al Dakrur Station,bus,6.00,3.00
+uSqPGMEHwN2LcA-Dx8IDf,10th of Ramadan Station - Bashtil,minibus,3.00,9.00
+uVXNDIyKAilRBZ3n92UQo,Moassasa Station - Remaya Station (New Mashaal),microbus,9.00,27.00
+uW2y9jwwdAHo_waEy2qex,New Marg Station - Qalyoub Exit,microbus,7.50,3.75
+utymBvr8ZF897oTW9pDue,Abd Al Moneim Riad Station - Om Bayoumi (Mintay),bus,4.00,2.00
+v3r7iBOk8eP_u6GCz6kpD,Manshiyat Nasser Station - Ramses Station,microbus,18.50,9.26
+vLtVl__J6Y88JxSMUbq9e,Isbiko Station - Moassasa Station,bus,1.00,1.54
+vPxZODNW0MlX1OZFVTl8e,Awwel Makram Ebeid - Ramses Station,microbus,12.00,6.00
+vWaavZmYB5sbQzR2d-U_U,1st Settlement Station (New Cairo) - Mostorod Station,minibus,5.50,2.75
+vffeFh9VQdtrf4m7w-fNP,Abd Al Moneim Riad Station - Ibrahim Bek,bus,2.00,2.97
+vvE6l7VzFeki_7IJpH25B,Attaba - Masaken Othman (Ezbet El Nakhl),bus,3.00,1.50
+w9djMYsSD5gf7qz9VLvjn,Abbasseya Station - Hadaba Wosta (Moqattam),microbus,5.50,2.75
+wGCNj9b51EYHmlNiQLQOJ,Masaken Al Shorouq - Mazallat Station,minibus,5.50,2.75
+wMjyQ7gRXkx7VXHzsFwCf,Al Shari' Al Gadeed (Bahteem) - Matareya Square Station,microbus,7.50,3.75
+wTMLwyykgGKLFW3yYaNnx,Masaken Al Wehda - Saqr Quraish Station,bus,2.00,1.00
+wVSEsc9QL4aBYHVv-Spy9,Al Wehda Imbaba (Al Bohi) - Bulaq Al Dakrur Station,microbus,15.50,9.76
+wYawpUlAxZrHlVxizOLid,Jazirat Mohamed - Qalaa Station,bus,2.00,1.00
+wefEKmjKPjq1ZbcWyQSwL,Masaken Othman (Ezbet El Nakhl) - New Marg Station,suzuki,10.00,5.00
+wgK6fiDsQ9Yiw7IeDStF9,Badr City - Hadaek EL Kobba,bus,2.00,1.00
+whPhZJOh0ITe1RuUOEZX2,Bulaq Al Dakrur Station - Darrasa,bus,2.00,1.00
+wjw5IKW5tGSh5Qf2OIk5Y,Moassasa Station - Obour Station,bus,2.00,1.00
+wz-ZLxXwobCpZlLGOs-nJ,Bulaq Al Dakrur Station - Hadaba Wosta (Moqattam),bus,3.00,9.00
+x0MiBbZzr0WNjON4yraWL,Ahmed Helmy Station - New Marg Station,minibus,2.00,1.00
+xHDTuKEcNGya_6TEqky9R,Al Qanatir Al Khayriyyah - Moassasa Station,microbus,30.00,25.39
+xP2sjSYD1lMXW6ZUlUVOe,6th District - 6th of October (Al Souq Al Qadeem) - Giza Square Station,microbus,6.50,3.25
+xQ-gNexveTXTu9hyB09su,Helmeyet El Zaitoun Metro - Kilo 4 & Half Station,microbus,16.00,8.00
+x_4y4YL3AYRZ74nIC-NQV,Abboud - Helwan Station,microbus,2.50,7.50
+xkcfLc0qC3yXgkL3QkYzS,Al Sayeda Aisha Station - Zahraa Ain Shams,minibus,3.00,1.50
+xniqp9cSgkWVk0k63CbZl,Ibrahim Bek - Masaken Sheraton,bus,3.00,1.50
+xolg4JwSJogcCGeExbjKu,Giza Square Station - Masallah Al Gadeda Station (Matareyya),minibus,6.50,3.25
+y-_-0L2mPQ5hq9U3U_Nk3,Hegaz Square - Tagneed (Al Remaya),minibus,2.50,1.25
+y2pNkYKdwmq-DYYWpGD5I,Al Nozha Al Gadida Station (Gesr El Suez Garage) - Dawaran Shubra Station,minibus,4.50,2.25
+yAI6yQ2LBxm7IO1KMcmR0,Imbaba Station - Warraq Al Arab (Cima),microbus,4.00,2.00
+yCzCB9uoQWDH4YDGoPa9W,3rd Settlement (New Cairo) - New Marg Station,bus,2.00,1.00
+yW2PB6nRIGF3AW92oa9Kq,Hyper 1 Station - Sheikh Zayed General Hospital,suzuki,12.00,6.00
+yiVgiNyYpe2oH4ZTN0Baq,Alf Maskan Station - Rehab - Gate 13 - 12,microbus,4.50,2.25
+ymp4c1P70mpX2Br4a7BZ8,Al Omraneyya Al Gadida - Qism El Hadayek,bus,3.50,1.75
+ynTk2w8k0i45iT5CkTzX-,Bulaq Al Dakrur Station - El Kafr (Birak Al Khiyam),microbus,18.00,19.25
+yonpH4_SVRs1MuN6Ixc7i,7th District Station (Nasr City) - Kafr Tohormos,minibus,2.00,5.13
+yyGnaQQgQqV2mgxb-3iuX,Badrasheen Station - Saqqara,microbus,15.00,7.50
+zRAXMgMRMVRhmAULPLo0R,Al Sayeda Aisha Station - Saad Zaghloul Metro,microbus,6.00,3.00
+zXpyM9xY7G9LBl-J7BFVC,Ahmed Helmy Station - Badr City,microbus,5.00,2.50
+zZOoW5YGvB9BYblSit-KB,Amiriya - Rehab - Gate 6,minibus,4.50,2.25
+zdqlYRVdftBHIeoVbaRin,Al Wehda Imbaba (Al Bohi) - Ramses Station,microbus,36.00,18.01
+zoG2ixCLqw8Ytm3UpbKCp,Al Nozha Al Gadida Station (Gesr El Suez Garage) - Mamaleek Station-Manial (Meqyas),minibus,2.50,1.25
