@@ -2,8 +2,7 @@
 
 Writes docs/map/*.webp and docs/map/places.json. The people are Meta's 30 m population map
 (CC BY 4.0), the water is from OpenStreetMap through Overture Maps (ODbL), and the services
-are the surveyed ones and the plan's, added up street by street. Needs data/plan.npz and the
-extra "map" packages.
+are the surveyed ones and the plan's, added up street by street. Needs the extra "map" packages.
 """
 
 from __future__ import annotations
@@ -22,6 +21,7 @@ from rasterio.windows import from_bounds
 
 from masar.geometry import shapes
 from masar.network import KM, Network
+from masar.work import Work
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA, OUT = ROOT / "data", ROOT / "docs" / "map"
@@ -197,8 +197,7 @@ def main() -> None:
     ground()
     net = Network.load(DATA / "network.npz")
     ways = shapes(net, DATA)
-    with np.load(DATA / "plan.npz") as f:
-        level = f["level"][: len(net.route_id)][net.line_route]
+    level = Work(DATA).plan.level[: len(net.route_id)][net.line_route]
     now, then = flow(ways, net.freq), flow(ways, net.freq * level)
     save("today", WHITE, strokes(now))
     save("plan", WHITE, strokes(then))

@@ -1,0 +1,191 @@
+[
+ {
+  "en": "Tahrir",
+  "ar": "التحرير",
+  "x": 1074,
+  "y": 857,
+  "close": false
+ },
+ {
+  "en": "6th of October",
+  "ar": "٦ أكتوبر",
+  "x": 231,
+  "y": 1093,
+  "close": false
+ },
+ {
+  "en": "Giza",
+  "ar": "الجيزة",
+  "x": 1005,
+  "y": 1045,
+  "close": false
+ },
+ {
+  "en": "Nasr City",
+  "ar": "مدينة نصر",
+  "x": 1378,
+  "y": 831,
+  "close": false
+ },
+ {
+  "en": "Helwan",
+  "ar": "حلوان",
+  "x": 1352,
+  "y": 1496,
+  "close": false
+ },
+ {
+  "en": "Shubra El Kheima",
+  "ar": "شبرا الخيمة",
+  "x": 1092,
+  "y": 580,
+  "close": false
+ },
+ {
+  "en": "New Cairo",
+  "ar": "القاهرة الجديدة",
+  "x": 1759,
+  "y": 911,
+  "close": false
+ },
+ {
+  "en": "El Obour",
+  "ar": "العبور",
+  "x": 1687,
+  "y": 373,
+  "close": false
+ },
+ {
+  "en": "Badr",
+  "ar": "بدر",
+  "x": 2522,
+  "y": 533,
+  "close": false
+ },
+ {
+  "en": "Heliopolis",
+  "ar": "مصر الجديدة",
+  "x": 1349,
+  "y": 616,
+  "close": false
+ },
+ {
+  "en": "10th of Ramadan",
+  "ar": "العاشر من رمضان",
+  "x": 2541,
+  "y": 49,
+  "close": false
+ },
+ {
+  "en": "Imbaba",
+  "ar": "إمبابة",
+  "x": 1017,
+  "y": 712,
+  "close": true
+ },
+ {
+  "en": "Zamalek",
+  "ar": "الزمالك",
+  "x": 1028,
+  "y": 796,
+  "close": true
+ },
+ {
+  "en": "Abbaseya",
+  "ar": "العباسية",
+  "x": 1190,
+  "y": 769,
+  "close": true
+ },
+ {
+  "en": "Ain Shams",
+  "ar": "عين شمس",
+  "x": 1305,
+  "y": 574,
+  "close": true
+ },
+ {
+  "en": "Bulaq El Dakrour",
+  "ar": "بولاق الدكرور",
+  "x": 946,
+  "y": 891,
+  "close": true
+ },
+ {
+  "en": "Sheikh Zayed",
+  "ar": "الشيخ زايد",
+  "x": 342,
+  "y": 854,
+  "close": true
+ },
+ {
+  "en": "El Shorouk",
+  "ar": "الشروق",
+  "x": 2199,
+  "y": 513,
+  "close": true
+ },
+ {
+  "en": "El Hawamdeya",
+  "ar": "الحوامدية",
+  "x": 1164,
+  "y": 1355,
+  "close": true
+ },
+ {
+  "en": "Qalyub",
+  "ar": "قليوب",
+  "x": 990,
+  "y": 415,
+  "close": true
+ },
+ {
+  "en": "15th of May",
+  "ar": "١٥ مايو",
+  "x": 1442,
+  "y": 1555,
+  "close": true
+ },
+ {
+  "en": "Old Cairo",
+  "ar": "مصر القديمة",
+  "x": 1055,
+  "y": 979,
+  "close": true
+ },
+ {
+  "en": "Mohandessin",
+  "ar": "المهندسين",
+  "x": 971,
+  "y": 838,
+  "close": true
+ },
+ {
+  "en": "Madinaty",
+  "ar": "مدينتي",
+  "x": 2182,
+  "y": 701,
+  "close": true
+ },
+ {
+  "en": "El Qanater",
+  "ar": "القناطر الخيرية",
+  "x": 783,
+  "y": 356,
+  "close": true
+ },
+ {
+  "en": "El Zeitoun",
+  "ar": "الزيتون",
+  "x": 1281,
+  "y": 674,
+  "close": true
+ },
+ {
+  "en": "Wadi Hof",
+  "ar": "وادي حوف",
+  "x": 1272,
+  "y": 1388,
+  "close": true
+ }
+]
