@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light">
+<meta name="description" content="Masar moves the buses and microbuses Greater Cairo already has to where they save people most time, and finds new lines for them.">
+<title>مسار: مواصلات القاهرة بنفس العربيات</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/cairo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#map"><span lang="ar">إلى الخريطة</span><span lang="en">Skip to the map</span></a>
+
+<header class="top">
+  <img class="scene" src="photos/bridge.webp" srcset="photos/bridge-small.webp 768w, photos/bridge.webp 1280w" sizes="(max-width: 44rem) 768px, 100vw" width="1280" height="850" fetchpriority="high"
+    alt="A crowded red bus crossing the 6th of October Bridge in Cairo, with two people standing in its open door">
+  <div class="bar">
+    <a class="sign" href="#top" aria-label="Masar">
+      <b lang="ar">مسار</b>
+      <i lang="en" dir="ltr">MASAR ST.</i>
+    </a>
+    <nav>
+      <button id="lang" type="button">English</button>
+      <a href="https://github.com/Mustafa-elsherif/masar-cairo"><span lang="ar">الكود</span><span lang="en">Code</span></a>
+    </nav>
+  </div>
+  <div class="say" id="top">
+    <h1><span lang="ar">نفس الأتوبيسات والميكروباصات، في أماكن أنفع</span><span lang="en">The same buses and microbuses, where they help more</span></h1>
+    <p><span lang="ar">مسار يعيد توزيع عربيات القاهرة الكبرى في ساعة الذروة الصباحية، ويقترح خطوطًا لا يسيّرها أحد اليوم. لا يضيف عربية واحدة.</span><span lang="en">Masar moves Greater Cairo’s morning vehicles between routes and proposes lines nobody runs today. It adds no vehicles at all.</span></p>
+  </div>
+</header>
+
+<main>
+<section class="road" aria-labelledby="map-title">
+  <div class="paint" id="facts"></div>
+  <h2 id="map-title" class="hidden"><span lang="ar">خريطة الخدمة</span><span lang="en">Map of the service</span></h2>
+  <div class="map" id="map">
+    <canvas id="canvas" tabindex="0" role="img" aria-label="Map of Greater Cairo’s public transport"></canvas>
+    <div class="views" role="group" aria-label="View">
+      <button type="button" data-view="today" aria-pressed="false"><span lang="ar">اليوم</span><span lang="en">Today</span></button>
+      <button type="button" data-view="plan" aria-pressed="true"><span lang="ar">الخطة</span><span lang="en">The plan</span></button>
+      <button type="button" data-view="change" aria-pressed="false"><span lang="ar">ما يتغيّر</span><span lang="en">What changes</span></button>
+    </div>
+    <div class="zoom" role="group" aria-label="Zoom">
+      <button type="button" data-zoom="1.6" aria-label="Zoom in">+</button>
+      <button type="button" data-zoom="0.625" aria-label="Zoom out">−</button>
+      <button type="button" data-zoom="0" aria-label="Whole city">⤢</button>
+    </div>
+    <p class="legend" id="legend" aria-live="polite"></p>
+  </div>
+
+  <form class="trip" id="trip" aria-labelledby="trip-title">
+    <h2 id="trip-title"><span lang="ar">جرّب رحلتك</span><span lang="en">Try your trip</span></h2>
+    <fieldset>
+      <legend><span lang="ar">أسكن في</span><span lang="en">I live in</span></legend>
+      <select id="from-district" aria-label="District you live in"></select>
+      <select id="from-area" aria-label="Area you live in"></select>
+    </fieldset>
+    <fieldset>
+      <legend><span lang="ar">أعمل في</span><span lang="en">I work in</span></legend>
+      <select id="to-district" aria-label="District you work in"></select>
+      <select id="to-centre" aria-label="Area you work in"></select>
+    </fieldset>
+    <div class="answer" id="answer" aria-live="polite"></div>
+  </form>
+</section>
+<div class="kerb" aria-hidden="true"></div>
+
+<section class="wall fleet" aria-labelledby="fleet-title">
+  <div>
+    <h2 id="fleet-title"><span lang="ar">الأسطول كما هو</span><span lang="en">The fleet stays as it is</span></h2>
+    <p class="lead"><span lang="ar">هذه هي العربيات التي تلزم لتسيير الخطوط المسجّلة صباحًا. كل نوع يبقى عدده كما هو، ولا يفقد أي خط أكثر من نصف خدمته. المترو لا يتغيّر.</span><span lang="en">These are the vehicles the recorded routes need each morning. Every kind keeps its number, and no route loses more than half its service. The metro is left alone.</span></p>
+    <ul class="plates" id="plates"></ul>
+  </div>
+  <figure>
+    <img src="photos/ramses.webp" width="1100" height="825" loading="lazy" alt="People with bags waiting beside a yellow and green bus at Ramses, Cairo’s main railway square">
+  </figure>
+</section>
+
+<section class="wall lines" aria-labelledby="lines-title">
+  <div class="heading">
+    <div>
+      <h2 id="lines-title"><span lang="ar">خطوط جديدة</span><span lang="en">New lines</span></h2>
+      <p class="lead" id="lines-lead"></p>
+    </div>
+    <figure>
+      <img src="photos/ticket.webp" width="640" height="344" loading="lazy" alt="A real five-pound Cairo bus ticket, brown ink on orange paper">
+      <figcaption><span lang="ar">تذكرة أتوبيس حقيقية من القاهرة، ٢٠٢١</span><span lang="en">A real Cairo bus ticket, 2021</span></figcaption>
+    </figure>
+  </div>
+  <ol class="tickets" id="tickets"></ol>
+  <button class="more" id="more" type="button" hidden></button>
+  <figure class="chart">
+    <figcaption><span lang="ar">ما تضيفه كل خطوة: متوسط دقائق الرحلة كما يشعر بها الراكب. دقيقة الانتظار أو المشي تُحسب بدقيقتين.</span><span lang="en">What each step adds: average minutes a trip as riders feel them. A minute waiting or walking counts as two.</span></figcaption>
+    <div id="steps"></div>
+  </figure>
+</section>
+<div class="kerb" aria-hidden="true"></div>
+
+<section class="road two" aria-labelledby="who-title">
+  <div>
+    <h2 id="who-title"><span lang="ar">من يكسب؟</span><span lang="en">Who gains?</span></h2>
+    <p id="who-lead"></p>
+    <figure class="chart">
+      <figcaption><span lang="ar">الدقائق التي توفّرها الخطة في الرحلة الواحدة، لكل خُمس من السكان حسب ما ينقص بيوتهم من صرف صحي ومياه وغاز (تعداد ٢٠١٧)</span><span lang="en">Minutes the plan saves on each trip, for each fifth of people by what their homes lack: sewer, water, gas (2017 census)</span></figcaption>
+      <div id="fifths"></div>
+    </figure>
+  </div>
+  <div>
+    <h2 id="wrong-title"><span lang="ar">وماذا لو كان النموذج مخطئًا؟</span><span lang="en">What if the model is wrong?</span></h2>
+    <p id="wrong-lead"></p>
+    <figure class="chart">
+      <figcaption><span lang="ar">متوسط دقائق الرحلة اليوم ومع الخطة، تحت كل افتراض</span><span lang="en">Average minutes a trip today and with the plan, under each assumption</span></figcaption>
+      <div id="wrong"></div>
+    </figure>
+  </div>
+</section>
+<div class="kerb" aria-hidden="true"></div>
+
+<section class="wall how" aria-labelledby="how-title">
+  <figure>
+    <img src="photos/minibus.webp" width="1200" height="798" loading="lazy" alt="A full green and orange minibus waiting beside shuttered shops in downtown Cairo">
+  </figure>
+  <div>
+    <h2 id="how-title"><span lang="ar">كيف يعمل</span><span lang="en">How it works</span></h2>
+    <ol class="how-steps">
+      <li><span lang="ar"><b>من يركب، وإلى أين.</b> لا يوجد إحصاء معلن للرحلات بين كل مكانين، فالرحلات هنا محسوبة: الناس تذهب إلى أماكن العمل، وتقلّ كلما طالت الرحلة. ضُبط ذلك على مسح البنك الدولي لركاب القاهرة.</span><span lang="en"><b>Who rides, and where to.</b> No count of trips between every two places is public, so trips are modelled: people go to jobs, less often the longer it takes. That is fitted to the World Bank’s survey of Cairo’s riders.</span></li>
+      <li><span lang="ar"><b>كيف يختارون.</b> الراكب في القاهرة لا ينتظر ميعادًا، بل يركب أول عربية تنفعه. وإذا جاءت ممتلئة ينتظر التالية. يحسب البرنامج هذا لكل بيت ولكل مكان عمل في أقل من ثانيتين.</span><span lang="en"><b>How they choose.</b> Nobody in Cairo waits for a timetable; they take the first vehicle that helps. If it arrives full, they wait for the next. The program works this out for every home and every job centre in under two seconds.</span></li>
+      <li><span lang="ar"><b>ما الذي يتغيّر.</b> تنتقل العربيات من خط إلى خط حتى تتساوى فائدة العربية الأخيرة في كل مكان. ثم يسعّر البرنامج عشرات الآلاف من الخطوط الممكنة، ويجرّب أفضلها، ولا يُبقي إلا ما يوفّر وقتًا فعلًا.</span><span lang="en"><b>What changes.</b> Vehicles move between routes until the last one saves as much everywhere. Then tens of thousands of possible lines are priced, the best are tried, and only those that really save time are kept.</span></li>
+    </ol>
+    <p><a href="https://github.com/Mustafa-elsherif/masar-cairo/blob/main/docs/method.md"><span lang="ar">الطريقة بالتفصيل والمراجع</span><span lang="en">The method in full, with references</span></a></p>
+  </div>
+</section>
+
+<section class="wall limits" aria-labelledby="limits-title">
+  <div>
+    <h2 id="limits-title"><span lang="ar">ما لا يعرفه مسار</span><span lang="en">What Masar does not know</span></h2>
+    <ul>
+      <li><span lang="ar">الشبكة المسجّلة من ٢٠٢٠–٢٠٢٢. خطوط كثيرة تغيّرت، ولم يُسجَّل كل ميكروباص.</span><span lang="en">The recorded network is from 2020–2022. Many routes have changed since, and not every microbus was recorded.</span></li>
+      <li><span lang="ar">الرحلات محسوبة وليست معدودة. الأرقام هنا للمقارنة بين اليوم والخطة، لا للتنبؤ برحلة بعينها.</span><span lang="en">Trips are modelled, not counted. The figures compare today with the plan; they do not predict one person’s journey.</span></li>
+      <li><span lang="ar">الخطة لا تعرف التراخيص ولا دخل السائق ولا سعر التذكرة. قبل تشغيل أي خط يجب سؤال من يقودونه ومن يركبونه.</span><span lang="en">The plan knows nothing of licences, drivers’ income or fares. Before any line runs, the people who drive it and ride it must be asked.</span></li>
+      <li><span lang="ar">الذروة الصباحية فقط، من السابعة إلى التاسعة.</span><span lang="en">Morning peak only, seven to nine.</span></li>
+    </ul>
+  </div>
+  <figure>
+    <img src="photos/ring-road.webp" width="1200" height="584" loading="lazy" alt="Cairo’s Ring Road: two white microbuses either side of a red pickup piled three metres high with sacks">
+  </figure>
+</section>
+</main>
+
+<footer>
+  <div class="signs">
+    <img src="photos/sign-1.webp" width="640" height="426" loading="lazy" alt="Weathered blue street sign: Baab El Wazeer St">
+    <img src="photos/sign-3.webp" width="640" height="426" loading="lazy" alt="Blue street sign, Chareh Abo Heriba, under two red signs to Aslan Square and Bab Zuwayla">
+    <img src="photos/sign-2.webp" width="640" height="426" loading="lazy" alt="Dark blue street sign on a stone wall: Zuqâq Baraka">
+  </div>
+  <div>
+    <h2><span lang="ar">المصادر</span><span lang="en">Sources</span></h2>
+    <p><span lang="ar">شبكة الخطوط والتعداد وتقدير الوظائف من <a href="https://github.com/transportforcairo/wri-numo_access-analysis">مواصلة للقاهرة (Transport for Cairo)</a>. لا يعيد مسار نشر ملفاتهم، وليس مشروعًا تابعًا لهم. السكان على الخريطة من <a href="https://registry.opendata.aws/dataforgood-fb-hrsl/">Meta</a> (CC BY 4.0). النيل والترع من مساهمي <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> عبر Overture Maps (ODbL).</span><span lang="en">Routes, census and estimated jobs from <a href="https://github.com/transportforcairo/wri-numo_access-analysis">Transport for Cairo</a>. Masar does not republish their files and is not affiliated with them. People on the map from <a href="https://registry.opendata.aws/dataforgood-fb-hrsl/">Meta</a> (CC BY 4.0). The Nile and canals © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors through Overture Maps (ODbL).</span></p>
+    <h2><span lang="ar">الصور</span><span lang="en">Photographs</span></h2>
+    <ul class="credits" id="credits"></ul>
+    <p class="made"><span lang="ar">مصطفى الشريف، ٢٠٢٦. الكود برخصة MIT.</span><span lang="en">Mustafa ElSherif, 2026. Code under the MIT licence.</span></p>
+  </div>
+</footer>
+
+<script src="data.js" defer></script>
+<script src="pairs.js" defer></script>
+<script src="map.js" defer></script>
+<script src="app.js" defer></script>
+</body>
+</html>
