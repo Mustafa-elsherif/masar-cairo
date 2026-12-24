@@ -4,8 +4,9 @@ No count of trips between every two places is public, so trips are modelled: peo
 jobs, less often the longer the journey (a gravity model). Two things tie it to the ground.
 
 * How quickly trips thin out with distance, and how much people mind changing vehicles, are
-  set so the model's journeys match the World Bank's 2021-22 survey of Greater Cairo public
-  transport users: a median of 52 minutes for women and 60 for men, in 1.6 and 1.8 vehicles.
+  set so the model's journeys match the World Bank's survey of 1,534 public transport users
+  in Cairo in early 2021: a median of 52 minutes for women and 60 for men, in 1.6 and 1.8
+  vehicles (Alam and Bagnoli, 2023, p. 41).
 * The survey of lines did not record every microbus. People whom the recorded vehicles could
   not possibly carry are taken to ride the unrecorded ones, and are left out. What remains is
   the riders today's recorded network does carry, and any plan must carry the same people.
