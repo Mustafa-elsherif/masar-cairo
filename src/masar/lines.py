@@ -184,24 +184,32 @@ def offers(
     return chosen
 
 
-def with_line(net: Network, c: Candidates, offer: Offer, seats: float) -> Network:
-    """The network with one more route, both directions."""
-    ways = [
-        slice(c.ptr[2 * offer.candidate + i], c.ptr[2 * offer.candidate + i + 1]) for i in (0, 1)
-    ]
-    stops, runs = [c.stop[w] for w in ways], [c.run[w] for w in ways]
+def line(net: Network, stops, runs, kind: int, freq: float, seats: float) -> Network:
+    """The network with one more route, given both its directions: stops, and the minutes from
+    each to the next."""
+    stops, runs = [np.asarray(s, int) for s in stops], [np.asarray(r, float) for r in runs]
     route, old = len(net.route_id), net.line_ptr[-1]
     name = f"{net.stop_name[stops[0][0]]} - {net.stop_name[stops[0][-1]]}"
+    vehicles = sum(r.sum() for r in runs) * freq / 60 * STAND
     return replace(
         net,
-        freq=np.r_[net.freq, offer.freq, offer.freq],
+        freq=np.r_[net.freq, freq, freq],
         line_route=np.r_[net.line_route, route, route],
         line_ptr=np.r_[net.line_ptr, old + len(stops[0]), old + len(stops[0]) + len(stops[1])],
         pos_stop=np.concatenate([net.pos_stop, *stops]),
         run=np.concatenate([net.run, *runs]),
         route_id=np.append(net.route_id, f"MASAR_{route}"),
         route_name=np.append(net.route_name, name),
-        route_kind=np.r_[net.route_kind, offer.kind],
-        vehicles=np.r_[net.vehicles, offer.vehicles],
+        route_kind=np.r_[net.route_kind, kind],
+        vehicles=np.r_[net.vehicles, vehicles],
         seats=np.r_[net.seats, seats],
+    )
+
+
+def with_line(net: Network, c: Candidates, offer: Offer, seats: float) -> Network:
+    """The network with a candidate line, there and back."""
+    i = 2 * offer.candidate
+    ways = [slice(c.ptr[k], c.ptr[k + 1]) for k in (i, i + 1)]
+    return line(
+        net, [c.stop[w] for w in ways], [c.run[w] for w in ways], offer.kind, offer.freq, seats
     )
