@@ -40,6 +40,15 @@ def _nearest(points: np.ndarray, at: np.ndarray) -> int:
     return int(np.hypot(*(points - at).T).argmin())
 
 
+def typical(net: Network, area: int, minutes: np.ndarray) -> int:
+    """The home in an area whose journey is the middle one: half its people have a shorter
+    journey, and half a longer one or none."""
+    here = np.flatnonzero(net.home_area == area)
+    order = here[np.argsort(minutes[here], kind="stable")]
+    held = np.cumsum(net.people[order])
+    return int(order[np.searchsorted(held, held[-1] / 2)])
+
+
 def tell(net: Network, j: Journey, begin: str, end: str) -> list[str]:
     out = []
     for leg in j.legs:
@@ -64,7 +73,9 @@ def tell(net: Network, j: Journey, begin: str, end: str) -> list[str]:
 def _trip(work: Work, args) -> None:
     c, net = work.census, work.net
     a, b = find(c, args.start), find(c, args.end)
-    home, job = _nearest(net.home_xy, middle(net, a)), _nearest(net.job_xy, middle(net, b))
+    middle(net, a)  # says so if nobody lives there
+    job = _nearest(net.job_xy, middle(net, b))
+    home = typical(net, a, work.settled("today").minutes[job])
     begin, end = label(c, a), label(c, b)
     print(f"{begin} to {end}, a weekday morning")
     for which, on in (("today", net), ("plan", work.plan.net)):
