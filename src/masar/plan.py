@@ -1,7 +1,8 @@
 """The planner: move vehicles to where they save people most, and add lines worth adding.
 
 Vehicles stay within their kind, so a kind's count never changes. No recorded route loses
-more than half its service. Service follows a rule that generalises Mohring's square root:
+more than half its service, and none runs more often than the busiest one recorded today, a
+vehicle a minute. Service follows a rule that generalises Mohring's square root:
 each route's share of vehicles moves toward the point where one more vehicle would save as
 much time on every route.
 """
@@ -18,6 +19,7 @@ from .lines import Offer, candidates, offers, with_line
 from .network import KIND_NAMES, Network
 
 KEEP, MOST = 0.5, 3.0  # a recorded route's service may halve or triple
+TOP = 60.0  # vehicles an hour, the most that any route has today
 TRIES, STEPS = 6, 6  # lines tried before each choice, and rounds of settling for each try
 ENOUGH = 0.02  # stop when the best line saves less than this, in weighted minutes a rider
 METRO = KIND_NAMES.index("metro")
@@ -55,8 +57,10 @@ def _worth(net, slope_total) -> np.ndarray:
 class Planner:
     """Passengers, crowding and service are moved together, a step at a time."""
 
-    def __init__(self, net: Network, riders: np.ndarray, taste: Taste | None = None):
-        self.taste, self.riders, self.net = taste or Taste(), riders, net
+    def __init__(
+        self, net: Network, riders: np.ndarray, taste: Taste | None = None, keep: float = KEEP
+    ):
+        self.taste, self.riders, self.net, self.keep = taste or Taste(), riders, net, keep
         self.level = np.ones(len(net.route_id))
         self.recorded = len(net.route_id)
         kinds = range(len(KIND_NAMES))
@@ -68,8 +72,12 @@ class Planner:
         self.price: dict[int, float] = {}
 
     def _limits(self):
+        """The least and most of each route's service, as multiples of what the network has."""
         new = np.arange(len(self.level)) >= self.recorded
-        return np.where(new, 0.2, KEEP), np.where(new, 4.0, MOST)
+        busiest = np.zeros(len(self.level))
+        np.maximum.at(busiest, self.net.line_route, self.net.freq)
+        room = np.maximum(TOP / np.maximum(busiest, 1e-9), 1)
+        return np.where(new, 0.2, self.keep), np.where(new, room, np.minimum(MOST, room))
 
     def settle(self, steps: int, count: float = 0.0, move: bool = True, stops: bool = False):
         """steps rounds of: route everyone, average crowding, and (if move) shift vehicles."""

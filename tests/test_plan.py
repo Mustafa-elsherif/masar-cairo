@@ -6,7 +6,7 @@ from conftest import town
 
 from masar.assign import Taste, assign
 from masar.lines import Candidates, Offer, _price, with_line
-from masar.plan import KEEP, MOST, Planner, _share
+from masar.plan import KEEP, MOST, TOP, Planner, _share
 
 
 def riders(net, scale=4.0):
@@ -79,3 +79,20 @@ def test_adding_lines_never_adds_vehicles():
         m = p.net.route_kind == kind
         assert (p.net.vehicles[m] * p.level[m]).sum() == pytest.approx(p.fleet[kind], rel=1e-6)
     assert all(h["saved"] > 0 for h in p.history)
+
+
+def test_no_route_runs_more_often_than_the_busiest_does_today():
+    net = town(7, lines=10, stops=16)
+    net = replace(net, freq=np.where(net.line_route == 3, 40.0, net.freq * 6))
+    p = Planner(net, riders(net, 30.0))
+    p.settle(30)
+    busiest = (net.freq * p.level[net.line_route]).max()
+    assert busiest <= max(TOP, net.freq.max()) + 1e-6
+    assert (p.level <= MOST + 1e-9).all()
+
+
+def test_a_gentler_plan_takes_less_from_each_route():
+    net = town(7, lines=10, stops=16)
+    p = Planner(net, riders(net), keep=0.9)
+    p.settle(30)
+    assert p.level.min() >= 0.9 - 1e-9
