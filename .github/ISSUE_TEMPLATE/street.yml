@@ -1,0 +1,13 @@
+name: A line that makes no sense on the street
+description: You ride, drive or live there, and the plan has it wrong
+body:
+  - type: input
+    id: line
+    attributes: { label: Which line or area, placeholder: "M3, or Maadi" }
+    validations: { required: true }
+  - type: textarea
+    id: why
+    attributes:
+      label: What is wrong with it
+      description: For example a street that vehicles cannot use, a route that stopped running, or a stop nobody uses.
+    validations: { required: true }

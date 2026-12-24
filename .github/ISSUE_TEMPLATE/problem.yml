@@ -1,0 +1,11 @@
+name: Something does not work
+description: A command, the page, the server or the feed
+body:
+  - type: input
+    id: version
+    attributes: { label: "Version of Masar and of Python, or your browser" }
+    validations: { required: true }
+  - type: textarea
+    id: steps
+    attributes: { label: "What you did, and what happened" }
+    validations: { required: true }
