@@ -1,4 +1,5 @@
 """Write what the page shows: docs/data.js, and docs/pairs.js with minutes between places.
+Also writes docs/plan/, the same plan for spreadsheets and maps.
 
 Only results are written: averages for each area, the new lines, and the map's pictures. The
 source feeds and census files stay where Transport for Cairo publishes them.
@@ -7,6 +8,7 @@ source feeds and census files stay where Transport for Cairo publishes them.
 from __future__ import annotations
 
 import base64
+import csv
 import json
 from pathlib import Path
 
@@ -16,7 +18,7 @@ from make_map import SCALE, TALL, WIDE, pixels
 
 from masar.geometry import Streets, shapes
 from masar.names import district
-from masar.network import KIND_NAMES
+from masar.network import KIND_NAMES, KM
 from masar.work import Work
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -124,6 +126,42 @@ def places(work: Work) -> dict:
     }
 
 
+def open_files(work: Work, lines: list[dict]) -> None:
+    """The plan for other programs: service on every recorded route, and the new lines."""
+    net, plan, folder = work.net, work.plan, DOCS / "plan"
+    folder.mkdir(exist_ok=True)
+    now, then = np.zeros(plan.recorded), np.zeros(plan.recorded)
+    np.maximum.at(now, net.line_route, net.freq)
+    np.maximum.at(then, net.line_route, plan.freq[: len(net.freq)])
+    with (folder / "service.csv").open("w", encoding="utf-8", newline="") as f:
+        out = csv.writer(f, lineterminator="\n")
+        out.writerow(["route_id", "route", "vehicle", "an_hour_today", "an_hour_planned"])
+        for r in np.argsort(net.route_id, kind="stable"):
+            kind = KIND_NAMES[net.route_kind[r]]
+            row = [net.route_id[r], net.route_name[r], kind, f"{now[r]:.2f}", f"{then[r]:.2f}"]
+            out.writerow(row)
+    streets, features = Streets(net, shapes(net, DATA)), []
+    for k, line in enumerate(lines):
+        a = plan.net.line_ptr[np.flatnonzero(plan.net.line_route == plan.recorded + k)[0]]
+        stops = plan.net.pos_stop[a : a + line["stops"]]
+        way = streets.along(stops) / KM
+        about = {
+            "line": f"M{k + 1}",
+            "from": line["en"][0],
+            "to": line["en"][1],
+            "from_ar": line["ar"][0],
+            "to_ar": line["ar"][1],
+            "vehicle": line["kind"],
+            "every_minutes": line["every"],
+            "vehicles": line["vehicles"],
+            "stops": [str(net.stop_name[s]) for s in stops],
+        }
+        path = {"type": "LineString", "coordinates": np.round(way, 5).tolist()}
+        features.append({"type": "Feature", "properties": about, "geometry": path})
+    text = json.dumps({"type": "FeatureCollection", "features": features}, ensure_ascii=False)
+    (folder / "new-lines.geojson").write_text(text + "\n", encoding="utf-8")
+
+
 def write(name: str, variable: str, value) -> None:
     text = json.dumps(value, ensure_ascii=False, separators=(",", ":"), allow_nan=False)
     path = DOCS / name
@@ -139,6 +177,8 @@ def main() -> None:
     write("pairs.js", "MASAR_PAIRS", found.pop("pairs"))
     results.pop("new_lines")
     wrong = results.pop("if_the_model_is_wrong")
+    lines = new_lines(work, arabic)
+    open_files(work, lines)
     write(
         "data.js",
         "MASAR",
@@ -147,7 +187,7 @@ def main() -> None:
             "kinds": KIND_NAMES,
             "map": {"wide": WIDE, "tall": TALL, "km": round(SCALE, 3)},
             "labels": json.loads((DOCS / "map" / "places.json").read_text(encoding="utf-8")),
-            "lines": new_lines(work, arabic),
+            "lines": lines,
             "wrong": [{"en": k, "ar": WRONG[k], **v} for k, v in wrong.items()],
             **found,
         },
