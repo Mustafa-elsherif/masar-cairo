@@ -1,0 +1,327 @@
+{
+ "riders_an_hour": 206081,
+ "routes": 928,
+ "stops": 2935,
+ "homes": 9564,
+ "people": 19190735,
+ "vehicles": {
+  "microbus": 3192,
+  "suzuki": 221,
+  "cooperative": 231,
+  "box": 20,
+  "bus": 1508,
+  "minibus": 1096,
+  "private bus": 50,
+  "metro": 118
+ },
+ "new_lines": [
+  {
+   "route": "Giza Bridge Exit to Cairo University - Al Gazaer Exit (Ring Rd.)",
+   "kind": "bus",
+   "freq": 10.0,
+   "vehicles": 21.43791666666669,
+   "priced": 0.0567,
+   "saved": 1.1648,
+   "total": 83.4789,
+   "level": 3.3168
+  },
+  {
+   "route": "Ahram Gardens Resort (6th of October) - Sekket Al Waili",
+   "kind": "bus",
+   "freq": 10.0,
+   "vehicles": 25.664166666666684,
+   "priced": 0.0447,
+   "saved": 0.8016,
+   "total": 82.8237,
+   "level": 5.1501
+  },
+  {
+   "route": "Arab Maadi - Bashtil El Balad",
+   "kind": "bus",
+   "freq": 6.0,
+   "vehicles": 12.324166666666667,
+   "priced": 0.0276,
+   "saved": 0.7112,
+   "total": 82.1158,
+   "level": 9.0293
+  },
+  {
+   "route": "Zahraa Ain Shams - Bigam",
+   "kind": "bus",
+   "freq": 4.0,
+   "vehicles": 6.409333333333318,
+   "priced": 0.0097,
+   "saved": 0.4356,
+   "total": 81.6975,
+   "level": 14.6048
+  },
+  {
+   "route": "Ghamra - Al Souq (Al Moqattam)",
+   "kind": "bus",
+   "freq": 4.0,
+   "vehicles": 3.8295000000000163,
+   "priced": 0.002,
+   "saved": 0.1619,
+   "total": 81.4669,
+   "level": 6.4724
+  },
+  {
+   "route": "Cairo Security Directorate - Kabdet Al Prince (Imbaba)",
+   "kind": "bus",
+   "freq": 4.0,
+   "vehicles": 3.472999999999994,
+   "priced": 0.0008,
+   "saved": 0.0347,
+   "total": 81.3587,
+   "level": 5.9005
+  },
+  {
+   "route": "Alf Maskan - Ring Rd. Steps to New Marg",
+   "kind": "bus",
+   "freq": 4.0,
+   "vehicles": 4.72394444444444,
+   "priced": -0.0013,
+   "saved": 0.0774,
+   "total": 81.2078,
+   "level": 4.6769
+  },
+  {
+   "route": "East Bulaq Dakrur (Nahya) - Basateen Steps (Ring Rd.)",
+   "kind": "bus",
+   "freq": 4.0,
+   "vehicles": 5.149444444444437,
+   "priced": -0.0004,
+   "saved": 0.0316,
+   "total": 81.0793,
+   "level": 6.1593
+  },
+  {
+   "route": "East Bulaq Dakrur (Nahya) - Abboud",
+   "kind": "bus",
+   "freq": 4.0,
+   "vehicles": 3.998166666666665,
+   "priced": -0.0005,
+   "saved": 0.0356,
+   "total": 81.0207,
+   "level": 6.5295
+  },
+  {
+   "route": "Abboud - Awwal Faisal",
+   "kind": "bus",
+   "freq": 4.0,
+   "vehicles": 5.160944444444455,
+   "priced": -0.0038,
+   "saved": 0.0266,
+   "total": 80.8504,
+   "level": 7.9643
+  }
+ ],
+ "plans": {
+  "Today": {
+   "minutes": 57.6946,
+   "median": 55.268,
+   "waiting": 8.5398,
+   "walking": 19.8213,
+   "riding": 29.3335,
+   "vehicles_boarded": 1.7235,
+   "weighted": 94.6731,
+   "fullest_line": 1.6234,
+   "still_moving": 0.0024
+  },
+  "Service moved": {
+   "minutes": 52.2077,
+   "median": 50.2155,
+   "waiting": 5.6057,
+   "walking": 18.3246,
+   "riding": 28.2774,
+   "vehicles_boarded": 1.7351,
+   "weighted": 84.8136,
+   "fullest_line": 1.2062,
+   "still_moving": 0.0009
+  },
+  "Service moved and new lines": {
+   "minutes": 49.4845,
+   "median": 47.2095,
+   "waiting": 4.7052,
+   "walking": 17.6736,
+   "riding": 27.1058,
+   "vehicles_boarded": 1.7715,
+   "weighted": 80.7209,
+   "fullest_line": 1.1473,
+   "still_moving": 0.0004
+  },
+  "New lines between the busiest pairs": {
+   "minutes": 51.6682,
+   "median": 49.6668,
+   "waiting": 5.4856,
+   "walking": 17.9821,
+   "riding": 28.2004,
+   "vehicles_boarded": 1.7649,
+   "weighted": 83.9604,
+   "fullest_line": 1.3179,
+   "still_moving": 0.001
+  }
+ },
+ "riders": {
+  "Service moved": {
+   "gain_over_5": 0.3841,
+   "gain_over_1": 0.5579,
+   "lose_over_1": 0.0631,
+   "lose_over_5": 0.0097,
+   "saved": 5.487
+  },
+  "Service moved and new lines": {
+   "gain_over_5": 0.4744,
+   "gain_over_1": 0.6189,
+   "lose_over_1": 0.0536,
+   "lose_over_5": 0.0063,
+   "saved": 8.21
+  },
+  "New lines between the busiest pairs": {
+   "gain_over_5": 0.4126,
+   "gain_over_1": 0.5814,
+   "lose_over_1": 0.0693,
+   "lose_over_5": 0.0103,
+   "saved": 6.026
+  }
+ },
+ "jobs_within_an_hour": [
+  0.2304,
+  0.3921
+ ],
+ "fifths": [
+  {
+   "minutes": 57.68,
+   "saved": 7.88,
+   "riders_for_each_1000_people": 12.9
+  },
+  {
+   "minutes": 58.15,
+   "saved": 7.74,
+   "riders_for_each_1000_people": 12.5
+  },
+  {
+   "minutes": 59.36,
+   "saved": 9.59,
+   "riders_for_each_1000_people": 11.1
+  },
+  {
+   "minutes": 57.37,
+   "saved": 8.7,
+   "riders_for_each_1000_people": 9.1
+  },
+  {
+   "minutes": 49.58,
+   "saved": 4.84,
+   "riders_for_each_1000_people": 5.2
+  }
+ ],
+ "if_the_model_is_wrong": {
+  "Half as many riders": {
+   "riders_an_hour": 120016,
+   "today": 58.3372,
+   "plan": 50.8146,
+   "waiting_today": 8.1997,
+   "waiting_plan": 4.8042,
+   "gain_over_5": 0.4583,
+   "gain_over_1": 0.6476,
+   "lose_over_1": 0.0573,
+   "lose_over_5": 0.0112,
+   "saved": 7.523
+  },
+  "Half as many again": {
+   "riders_an_hour": 275255,
+   "today": 57.318,
+   "plan": 49.5973,
+   "waiting_today": 8.6175,
+   "waiting_plan": 5.3076,
+   "gain_over_5": 0.4365,
+   "gain_over_1": 0.5728,
+   "lose_over_1": 0.0686,
+   "lose_over_5": 0.0108,
+   "saved": 7.721
+  },
+  "Much shorter trips": {
+   "riders_an_hour": 218801,
+   "today": 51.03,
+   "plan": 44.7588,
+   "waiting_today": 7.2002,
+   "waiting_plan": 4.512,
+   "gain_over_5": 0.4182,
+   "gain_over_1": 0.5719,
+   "lose_over_1": 0.0545,
+   "lose_over_5": 0.0079,
+   "saved": 6.271
+  },
+  "Much longer trips": {
+   "riders_an_hour": 196034,
+   "today": 63.1373,
+   "plan": 53.6806,
+   "waiting_today": 9.4911,
+   "waiting_plan": 5.1569,
+   "gain_over_5": 0.5145,
+   "gain_over_1": 0.6486,
+   "lose_over_1": 0.0526,
+   "lose_over_5": 0.0065,
+   "saved": 9.457
+  },
+  "Trips to where people live, not to jobs": {
+   "riders_an_hour": 194799,
+   "today": 59.2333,
+   "plan": 50.8305,
+   "waiting_today": 9.2128,
+   "waiting_plan": 5.3994,
+   "gain_over_5": 0.4826,
+   "gain_over_1": 0.6276,
+   "lose_over_1": 0.0544,
+   "lose_over_5": 0.0114,
+   "saved": 8.403
+  },
+  "Waiting feels no worse than riding": {
+   "riders_an_hour": 204368,
+   "today": 62.8488,
+   "plan": 51.5418,
+   "waiting_today": 13.6793,
+   "waiting_plan": 6.6757,
+   "gain_over_5": 0.5041,
+   "gain_over_1": 0.6285,
+   "lose_over_1": 0.073,
+   "lose_over_5": 0.013,
+   "saved": 11.307
+  }
+ },
+ "gentler": {
+  "No route keeps less than 90%": {
+   "minutes": 53.3344,
+   "median": 51.2447,
+   "waiting": 6.5393,
+   "walking": 18.7471,
+   "riding": 28.0481,
+   "vehicles_boarded": 1.7229,
+   "weighted": 87.2353,
+   "fullest_line": 1.1682,
+   "still_moving": 0.0008,
+   "gain_over_5": 0.2885,
+   "gain_over_1": 0.4616,
+   "lose_over_1": 0.0479,
+   "lose_over_5": 0.0062,
+   "saved": 4.36
+  },
+  "No route keeps less than 75%": {
+   "minutes": 51.0137,
+   "median": 48.778,
+   "waiting": 5.5649,
+   "walking": 18.171,
+   "riding": 27.2779,
+   "vehicles_boarded": 1.7474,
+   "weighted": 83.4863,
+   "fullest_line": 1.0664,
+   "still_moving": 0.0006,
+   "gain_over_5": 0.4079,
+   "gain_over_1": 0.5564,
+   "lose_over_1": 0.0493,
+   "lose_over_5": 0.0053,
+   "saved": 6.681
+  }
+ }
+}
