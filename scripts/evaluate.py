@@ -1,7 +1,6 @@
 """Measure the plan: against today, against simpler plans, and with the demand model wrong.
 
-Needs data/plan.npz from scripts/make_plan.py. Takes about 45 minutes on two cores and
-writes docs/results.json and data/areas.npz, which the page export reads.
+Takes about 45 minutes on two cores. Writes docs/results.json, and data/areas.npz for the page.
 """
 
 from __future__ import annotations
@@ -15,13 +14,14 @@ from scipy.spatial import cKDTree
 
 from masar import demand, equity, network
 from masar.assign import Taste
-from masar.crowd import balance
-from masar.lines import Offer, candidates
+from masar.lines import Offer, _alike, candidates
 from masar.plan import Planner
+from masar.work import Settled, Work, settle
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 BEGIN = time.time()
+NEVER = 999.0  # minutes, where nothing goes
 
 
 def say(*words):
@@ -34,26 +34,31 @@ def middle(v, w):
     return float(v[order][np.searchsorted(total, total[-1] / 2)])
 
 
+def summary(net, freq, riders, s: Settled) -> dict:
+    """Averages for each rider."""
+    n, used = riders.sum(), riders > 0
+    fullest = np.maximum.reduceat(s.load, net.line_ptr[:-1])
+    out = {
+        "minutes": (s.waited + s.walked + s.rode) / n,
+        "median": middle(s.minutes[used], riders[used]),
+        "waiting": s.waited / n,
+        "walking": s.walked / n,
+        "riding": s.rode / n,
+        "vehicles_boarded": s.boardings / n,
+        "weighted": s.total / n,
+        "fullest_line": float((fullest / (freq * net.seats[net.line_route])).max()),
+        "still_moving": s.gap,
+    }
+    return {k: round(float(v), 4) for k, v in out.items()}
+
+
 def measure(net, level, riders, taste=None, rounds=40):
     """Settle passengers and crowding under a plan: averages for each rider, and minutes for
     every pair of home and job centre."""
     freq = net.freq * level[net.line_route]
-    b = balance(net, freq, riders, taste, rounds, costs=True)
-    r, n, used = b.result, riders.sum(), riders > 0
-    load = np.maximum.reduceat(b.through + b.boarded, net.line_ptr[:-1])
-    minutes = np.where(np.isfinite(r.minutes), r.minutes, 999)
-    out = {
-        "minutes": (r.waited + r.walked + r.rode) / n,
-        "median": middle(minutes[used], riders[used]),
-        "waiting": r.waited / n,
-        "walking": r.walked / n,
-        "riding": r.rode / n,
-        "vehicles_boarded": r.boardings / n,
-        "weighted": r.total / n,
-        "fullest_line": float((load / (freq * net.seats[net.line_route])).max()),
-        "still_moving": b.gap,
-    }
-    return {k: round(float(v), 4) for k, v in out.items()}, minutes
+    s = settle(net, freq, riders, taste, rounds)
+    s.minutes = np.where(np.isfinite(s.minutes), s.minutes, NEVER)
+    return summary(net, freq, riders, s), s.minutes
 
 
 def compare(now, then, riders) -> dict:
@@ -71,11 +76,11 @@ def compare(now, then, riders) -> dict:
     return {**share, "saved": round(float((d * w).sum() / w.sum()), 3)}
 
 
-def busiest_pairs(net, riders, plan) -> tuple:
+def busiest_pairs(p: Planner, history) -> tuple:
     """A simpler plan: the same number of new lines, between the pairs of termini with the
-    most trips from around one to around the other. Service is then moved as in the plan."""
-    p = Planner(net, riders)
-    p.settle(50)
+    most trips from around one to around the other. p has moved service already, and moves it
+    again around the new lines."""
+    net, riders = p.net, p.riders
     r = p.settle(4, count=8, stops=True)
     pool = candidates(net, r.riders)
     ends = np.array(
@@ -95,8 +100,13 @@ def busiest_pairs(net, riders, plan) -> tuple:
     np.add.at(trips.T, near[gap < 1], from_[gap < 1])
     at = np.searchsorted(names, ends)
     flow = trips[at[:, 0], at[:, 1]] + trips[at[:, 1], at[:, 0]]
-    chosen = np.argsort(-flow, kind="stable")[: len(plan.history)]
-    for i, h in zip(chosen, plan.history, strict=True):
+    chosen: list[int] = []
+    for i in np.argsort(-flow, kind="stable"):  # no two over mostly the same streets
+        if all(_alike(pool, i, j) <= 0.5 for j in chosen):
+            chosen.append(i)
+        if len(chosen) == len(history):
+            break
+    for i, h in zip(chosen, history, strict=True):
         kind = network.KIND_NAMES.index(h["kind"])
         vehicles = pool.minutes[i] * h["freq"] / 60 * network.STAND
         p._add(pool, Offer(int(i), kind, h["freq"], float(vehicles), 0.0))
@@ -104,25 +114,76 @@ def busiest_pairs(net, riders, plan) -> tuple:
     return p.net, p.level
 
 
-class Saved:
-    def __init__(self):
-        with np.load(DATA / "plan.npz") as f:
-            self.level, self.moved = f["level"], f["moved"]
-        self.net = network.Network.load(DATA / "plan_network.npz")
-        self.history = json.loads((ROOT / "docs" / "lines.json").read_text(encoding="utf-8"))
+def by_pair(minutes, net, areas: int) -> np.ndarray:
+    """Minutes from each area to each job centre, averaged over the people who can get there;
+    255 where fewer than half can. Everything above 250 is written as 250."""
+    out = np.full((len(net.jobs), areas), 255, np.uint8)
+    for d, m in enumerate(minutes):
+        ok = m < NEVER
+        can = np.bincount(net.home_area[ok], net.people[ok], areas)
+        total = np.bincount(net.home_area[ok], (m * net.people)[ok], areas)
+        live = np.bincount(net.home_area, net.people, areas)
+        here = (live > 0) & (can >= live / 2)
+        out[d, here] = np.minimum(np.round(total[here] / can[here]), 250)
+    return out
+
+
+def areas(net, c, riders, now, then) -> tuple[dict, list, list]:
+    """What the plan does for people living in each census area, for the city's share of jobs
+    within an hour, and for each fifth of people by what their homes lack."""
+    who, area, count = riders.sum(0), net.home_area, len(c.people)
+    weight, live = np.bincount(area, who, count), np.bincount(area, net.people, count)
+
+    def share(part, whole, empty):
+        return np.divide(part, whole, out=np.full(count, empty), where=whole > 0)
+
+    before, after = (
+        share(np.bincount(area, (m * riders).sum(0), count), weight, np.nan) for m in (now, then)
+    )
+    reach = [((m <= 60) * net.jobs[:, None]).sum(0) / net.jobs.sum() for m in (now, then)]
+    hour = [share(np.bincount(area, r * net.people, count), live, 0.0) for r in reach]
+    city = [round(float((r * net.people).sum() / net.people.sum()), 4) for r in reach]
+    score = equity.lacking(c)
+    fifth = equity.fifths(score, c.people)
+    first, saved = (now * riders).sum(0), ((now - then) * riders).sum(0)
+    fifths = [
+        {
+            "minutes": round(float(first[m].sum() / who[m].sum()), 2),
+            "saved": round(float(saved[m].sum() / who[m].sum()), 2),
+            "riders_for_each_1000_people": round(
+                float(1000 * who[m].sum() / net.people[m].sum()), 1
+            ),
+        }
+        for m in (fifth[area] == k for k in range(5))
+    ]
+    kept = {
+        "before": before,
+        "after": after,
+        "riders": weight,
+        "live": live,
+        "hour_now": hour[0],
+        "hour_plan": hour[1],
+        "fifth": fifth,
+        "score": score,
+        "pairs_now": by_pair(now, net, count),
+        "pairs_plan": by_pair(then, net, count),
+    }
+    return kept, city, fifths
 
 
 def main() -> None:
-    net, plan = network.Network.load(DATA / "network.npz"), Saved()
-    riders = np.load(DATA / "riders.npy").astype(float)
+    work = Work(DATA, say)
+    net, plan, riders, c = work.net, work.plan, work.riders, work.census
     n, one = riders.sum(), np.ones(len(net.route_id))
     now, m_now = measure(net, one, riders)
     say("today", now)
-    moved, m_moved = measure(net, plan.moved, riders)
+    planner = Planner(net, riders)
+    planner.settle(50)
+    moved, m_moved = measure(net, planner.level, riders)
     say("service moved", moved)
     full, m_full = measure(plan.net, plan.level, riders)
     say("plan", full)
-    simple, m_simple = measure(*busiest_pairs(net, riders, plan), riders)
+    simple, m_simple = measure(*busiest_pairs(planner, plan.history), riders)
     say("busiest pairs", simple)
     out = {
         "riders_an_hour": round(float(n)),
@@ -134,7 +195,7 @@ def main() -> None:
             k: round(float(net.vehicles[net.route_kind == i].sum()))
             for i, k in enumerate(network.KIND_NAMES)
         },
-        "new_lines": len(plan.history),
+        "new_lines": plan.history,
         "plans": {
             "Today": now,
             "Service moved": moved,
@@ -147,54 +208,8 @@ def main() -> None:
             "New lines between the busiest pairs": compare(m_now, m_simple, riders),
         },
     }
-    c = network.census(DATA)
-    # areas: averages for riders living in each, and the jobs they can reach in an hour
-    who = riders.sum(0)
-    area, count = net.home_area, len(c.people)
-    weight = np.bincount(area, who, count)
-
-    def by_area(v):
-        return np.divide(
-            np.bincount(area, v, count), weight, out=np.full(count, np.nan), where=weight > 0
-        )
-
-    before, after = by_area((m_now * riders).sum(0)), by_area((m_full * riders).sum(0))
-    total = net.jobs.sum()
-    reach = [((m <= 60) * net.jobs[:, None]).sum(0) / total for m in (m_now, m_full)]
-    live = np.bincount(area, net.people, count)
-    hour = [
-        np.divide(
-            np.bincount(area, r * net.people, count), live, out=np.zeros(count), where=live > 0
-        )
-        for r in reach
-    ]
-    out["jobs_within_an_hour"] = [
-        round(float((r * net.people).sum() / net.people.sum()), 4) for r in reach
-    ]
-    score = equity.lacking(c)
-    fifth = equity.fifths(score, c.people)
-    saved = ((m_now - m_full) * riders).sum(0)
-    out["fifths"] = [
-        {
-            "minutes": round(float((m_now * riders).sum(0)[m].sum() / who[m].sum()), 2),
-            "saved": round(float(saved[m].sum() / who[m].sum()), 2),
-            "riders_for_each_1000_people": round(
-                float(1000 * who[m].sum() / net.people[m].sum()), 1
-            ),
-        }
-        for m in (fifth[area] == k for k in range(5))
-    ]
-    np.savez_compressed(
-        DATA / "areas.npz",
-        before=before,
-        after=after,
-        riders=weight,
-        live=live,
-        hour_now=hour[0],
-        hour_plan=hour[1],
-        fifth=fifth,
-        score=score,
-    )
+    kept, out["jobs_within_an_hour"], out["fifths"] = areas(net, c, riders, m_now, m_full)
+    np.savez_compressed(DATA / "areas.npz", **kept)
     say("fifths", out["fifths"])
 
     near = cKDTree(net.job_xy).query(net.home_xy)[1]
