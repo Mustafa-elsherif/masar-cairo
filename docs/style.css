@@ -161,6 +161,12 @@ html[lang="en"] .answer .big { font-family: var(--latin); font-weight: 400; font
 .answer p { max-width: 38rem; }
 .answer p + p { margin-top: .5rem; color: #cfcabd; }
 
+.ways { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; gap: 1rem 2.6rem; margin-top: .8rem; padding-top: 1.2rem; border-top: 5px dashed #f0ece044; }
+.ways h3 { margin: 0; font-size: 1.15rem; }
+.ways ol { margin: .5rem 0 0; padding-inline-start: 1.3rem; }
+.ways li::marker { color: var(--yellow); font-weight: 800; }
+.ways p { grid-column: 1 / -1; font-size: .95rem; }
+
 /* The kerb, painted black and white */
 .kerb {
   height: 22px;
@@ -257,7 +263,7 @@ footer p, .credits { font-size: .97rem; max-width: 52rem; }
 }
 @media (max-width: 44rem) {
   .trip { grid-template-columns: 1fr; }
-  .answer { grid-template-columns: 1fr; }
+  .answer, .ways { grid-template-columns: 1fr; }
   .heading { grid-template-columns: 1fr; }
   .heading figure { max-width: 17rem; }
   .map { height: 74vh; }

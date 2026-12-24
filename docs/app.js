@@ -131,6 +131,7 @@
   for (const b of document.querySelectorAll("[data-view]")) b.addEventListener("click", () => { if (chosen >= 0) choose(chosen); look(b.dataset.view); });
   for (const b of document.querySelectorAll("[data-zoom]")) b.addEventListener("click", () => map.zoom(+b.dataset.zoom));
 
+  let asked = 0;
   /* A trip: minutes between every area and every job centre, a byte each */
   const pairs = {};
   for (const [k, v] of Object.entries(window.MASAR_PAIRS)) pairs[k] = Uint8Array.from(atob(v), (c) => c.charCodeAt(0));
@@ -172,6 +173,7 @@
     map.pins([[...a.at, areaName(a)], [...w.at, workName(w)]]);
     if (move) map.fit([a.at, w.at], 0.55);
     if (m === 255 && p === 255) {
+      asked++;
       box.replaceChildren(make("p", {}, both("أغلب سكان هذه المنطقة لا يصلون إلى هناك بالخطوط المسجّلة، لا اليوم ولا مع الخطة.", "Most people here cannot get there on the recorded routes, today or with the plan.")));
       return;
     }
@@ -186,8 +188,40 @@
         make("p", {}, both(
           `كل رحلات الصباح من هذه المنطقة: ${number(a.trip[0])} دقيقة اليوم، ${number(a.trip[1])} مع الخطة. وظائف يمكن الوصول إليها خلال ساعة: ${share(a.hour[0])} اليوم، ${share(a.hour[1])} مع الخطة.`,
           `All morning trips from this area: ${number(a.trip[0])} minutes today, ${number(a.trip[1])} with the plan. Jobs within an hour: ${share(a.hour[0])} today, ${share(a.hour[1])} with the plan.`))));
+    directions(a, w);
   }
   $("trip").addEventListener("submit", (e) => e.preventDefault());
+
+  /* Served by "masar serve", the page can also say which vehicles to take. */
+  async function directions(a, w) {
+    if (!("live" in root.dataset)) return;
+    const turn = ++asked, box = make("div", { class: "ways" }, both("جارٍ البحث عن الطريق…", "Looking for the way…"));
+    $("answer").append(box);
+    let found;
+    try {
+      const reply = await fetch(`api/trip?${new URLSearchParams({ from: a.ar, to: w.ar })}`);
+      found = await reply.json();
+      if (!reply.ok) throw new Error(found.error);
+    } catch (problem) {
+      if (turn === asked) box.textContent = problem.message;
+      return;
+    }
+    if (turn !== asked) return;
+    const min = (v) => both(`${number(v)} دقيقة`, `${number(v)} min`);
+    const stop = (s) => (s === "work" ? workName(w) : s === "home" ? areaName(a) : s);
+    const step = (l) => {
+      if ("walk" in l) return l.walk < 0.5 ? null : make("li", { class: "walk" }, both(`امشِ ${min(l.walk)} إلى `, `Walk ${min(l.walk)} to `), make("bdi", {}, stop(l.to)));
+      const first = l.lines[0], more = l.lines.length - 1 + l.others;
+      const kind = first.kind === "metro" ? both("المترو", "metro") : kindName(first.kind);
+      return make("li", {}, both(`انتظر ${min(l.wait)}، ثم اركب ${kind} `, `Wait ${min(l.wait)}, then take the ${kind} `), make("bdi", {}, first.name),
+        more ? both(` أو واحدًا من ${number(more)} غيره`, ` or one of ${number(more)} others`) : null,
+        both(`، ${min(l.ride)} إلى `, `, ${min(l.ride)} to `), make("bdi", {}, stop(l.to)));
+    };
+    const way = (title, told) => make("section", {}, make("h3", {}, title, told ? ` ${min(told.minutes)}` : ""),
+      told ? make("ol", {}, ...told.legs.map(step)) : make("p", {}, both("لا طريق بالخطوط المسجّلة.", "No way there on the recorded routes.")));
+    box.replaceChildren(way(both("اليوم:", "Today:"), found.today), way(both("مع الخطة:", "With the plan:"), found.plan),
+      make("p", {}, both("الطريق الأرجح من بيت متوسط في المنطقة. أسماء المواقف كما سُجّلت بالإنجليزية.", "The likeliest way from a typical home in the area.")));
+  }
 
   /* Charts */
   function table(head, rows) {
