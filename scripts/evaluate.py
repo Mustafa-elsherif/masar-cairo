@@ -1,11 +1,13 @@
 """Measure the plan: against today, against simpler plans, and with the demand model wrong.
 
-Takes about 45 minutes on two cores. Writes docs/results.json, and data/areas.npz for the page.
+Takes about an hour on two cores; name the parts to run only some: plans, gentler, wrong.
+Writes docs/results.json, and data/areas.npz for the page.
 """
 
 from __future__ import annotations
 
 import json
+import sys
 import time
 from pathlib import Path
 
@@ -171,11 +173,10 @@ def areas(net, c, riders, now, then) -> tuple[dict, list, list]:
     return kept, city, fifths
 
 
-def main() -> None:
-    work = Work(DATA, say)
+def plans(work: Work) -> dict:
+    """Today against the plan, against moving service alone, and against a simpler plan."""
     net, plan, riders, c = work.net, work.plan, work.riders, work.census
-    n, one = riders.sum(), np.ones(len(net.route_id))
-    now, m_now = measure(net, one, riders)
+    now, m_now = measure(net, np.ones(len(net.route_id)), riders)
     say("today", now)
     planner = Planner(net, riders)
     planner.settle(50)
@@ -185,8 +186,10 @@ def main() -> None:
     say("plan", full)
     simple, m_simple = measure(*busiest_pairs(planner, plan.history), riders)
     say("busiest pairs", simple)
-    out = {
-        "riders_an_hour": round(float(n)),
+    kept, city, fifths = areas(net, c, riders, m_now, m_full)
+    np.savez_compressed(DATA / "areas.npz", **kept)
+    return {
+        "riders_an_hour": round(float(riders.sum())),
         "routes": len(net.route_id),
         "stops": len(net.stop_xy),
         "homes": len(net.people),
@@ -207,11 +210,28 @@ def main() -> None:
             "Service moved and new lines": compare(m_now, m_full, riders),
             "New lines between the busiest pairs": compare(m_now, m_simple, riders),
         },
+        "jobs_within_an_hour": city,
+        "fifths": fifths,
     }
-    kept, out["jobs_within_an_hour"], out["fifths"] = areas(net, c, riders, m_now, m_full)
-    np.savez_compressed(DATA / "areas.npz", **kept)
-    say("fifths", out["fifths"])
 
+
+def gentler(work: Work) -> dict:
+    """The same new lines when no recorded route may lose more than a tenth, or a quarter."""
+    net, riders, out = work.net, work.riders, {}
+    _, m_now = measure(net, np.ones(len(net.route_id)), riders)
+    for keep in (0.9, 0.75):
+        p = Planner(net, riders, keep=keep)
+        p.resume(work.plan)
+        p.settle(60)
+        r, m = measure(p.net, p.level, riders)
+        out[f"No route keeps less than {keep:.0%}"] = {**r, **compare(m_now, m, riders)}
+        say(keep, r)
+    return {"gentler": out}
+
+
+def wrong(work: Work) -> dict:
+    """The plan under six sets of trips, or tastes, that it was not made for."""
+    net, plan, out = work.net, work.plan, {}
     near = cKDTree(net.job_xy).query(net.home_xy)[1]
     lived_in = np.bincount(near, net.people, len(net.jobs))
     worlds = {
@@ -222,13 +242,11 @@ def main() -> None:
         "Trips to where people live, not to jobs": {"jobs": lived_in},
         "Waiting feels no worse than riding": {"taste": Taste(wait=1.0)},
     }
-    out["if_the_model_is_wrong"] = {}
     for name, k in worlds.items():
-        q = demand.morning(net, **k)
-        taste = k.get("taste")
-        a, ma = measure(net, one, q, taste, 30)
+        q, taste = demand.morning(net, **k), k.get("taste")
+        a, ma = measure(net, np.ones(len(net.route_id)), q, taste, 30)
         b, mb = measure(plan.net, plan.level, q, taste, 30)
-        out["if_the_model_is_wrong"][name] = {
+        out[name] = {
             "riders_an_hour": round(float(q.sum())),
             "today": a["minutes"],
             "plan": b["minutes"],
@@ -236,10 +254,20 @@ def main() -> None:
             "waiting_plan": b["waiting"],
             **compare(ma, mb, q),
         }
-        say(name, out["if_the_model_is_wrong"][name])
-    text = json.dumps(out, indent=1, allow_nan=False) + "\n"
-    (ROOT / "docs" / "results.json").write_text(text, encoding="utf-8")
+        say(name, out[name])
+    return {"if_the_model_is_wrong": out}
+
+
+PARTS = {"plans": plans, "gentler": gentler, "wrong": wrong}
+
+
+def main(parts: list[str]) -> None:
+    work, path = Work(DATA, say), ROOT / "docs" / "results.json"
+    found = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+    for part in parts or PARTS:
+        found.update(PARTS[part](work))
+        path.write_text(json.dumps(found, indent=1, allow_nan=False) + "\n", encoding="utf-8")
 
 
 if __name__ == "__main__":
-    main()
+    main(sys.argv[1:])
