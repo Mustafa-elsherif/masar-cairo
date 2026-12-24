@@ -6,42 +6,10 @@ from collections import defaultdict
 
 import numpy as np
 import pytest
-from conftest import town
 
 from masar import gtfs, work
-from masar.assign import assign
 from masar.cli import main
 from masar.geometry import Streets
-from masar.plan import Planner
-
-
-@pytest.fixture
-def folder(tmp_path):
-    """A folder with a small town, its riders, and a plan with one new line."""
-    net = town(7, lines=10, stops=16)
-    net.save(tmp_path / "network.npz")
-    q = np.where(np.isfinite(assign(net).cost), 3.0, 0)
-    np.savez(tmp_path / "riders.npz", riders=q.astype("f4"))
-    p = Planner(net, q)
-    p.settle(5)
-    plan = p.plan()
-    rng = np.random.default_rng(0)
-    there = net.pos_stop[: net.line_ptr[1]]
-    legs = np.r_[rng.uniform(1, 4, len(there) - 1), 0.0]
-    saved = work.dump(plan)
-    saved["new"] = [
-        {
-            "route": "new",
-            "kind": "bus",
-            "freq": 6.0,
-            "level": 1.5,
-            "saved": 0.1,
-            "stops": [there.tolist(), there[::-1].tolist()],
-            "run": [legs.tolist(), np.r_[legs[:-1][::-1], 0.0].tolist()],
-        }
-    ]
-    (tmp_path / "plan.json").write_text(json.dumps(saved), encoding="utf-8")
-    return tmp_path
 
 
 def quiet(*_):
