@@ -16,6 +16,8 @@ exist that nobody runs today?
 
 It moves service between 925 routes and adds 10 lines, without adding a vehicle:
 
+![Minutes for the average morning trip, door to door. Modelled trips, with the vehicles that run today. Shorter is better.](docs/diagrams/results.webp)
+
 | Average morning trip, door to door | Minutes | Waiting |
 |---|---:|---:|
 | Today's recorded network | 57.7 | 8.5 |
@@ -67,6 +69,8 @@ Names work in Arabic or English, as people say them: `masar trip المطرية 
 settles 206,000 riders and takes about four minutes; later ones take seconds.
 
 ## How it works
+
+![How it works. 925 routes: As Transport for Cairo recorded them. Riders: Each takes whichever useful vehicle comes first. Crowding: Full buses pass people by, and the model knows. Balance: Vehicles move until the last one helps equally everywhere. Ten new lines: Drawn where they save the most.](docs/diagrams/how-it-works.webp)
 
 1. **Riders take whichever vehicle comes first.** Nobody in Cairo waits for a timetable. At each stop there
    is a set of lines worth boarding, and the best set for every home and every job centre is found exactly
